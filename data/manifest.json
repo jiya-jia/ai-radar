@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T16:30:17+08:00",
+  "generated_at": "2026-11-30T05:09:24+08:00",
   "total_dates": 83,
-  "total_items": 1984,
+  "total_items": 1986,
   "dates": [
     {
       "date": "2026-11-29",
-      "count": 7,
+      "count": 9,
       "sources": 2,
       "categories": {
-        "资讯": 3,
+        "资讯": 5,
         "机器人": 1,
         "模型": 2,
         "研究": 1
