@@ -1,8 +1,17 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-29T04:44:52+08:00",
-  "count": 9,
+  "generated_at": "2026-11-29T16:30:17+08:00",
+  "count": 10,
   "items": [
+    {
+      "title": "200亿美元…史上最贵AI自媒体",
+      "desc": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+      "link": "https://www.qbitai.com/2026/11/513577.html",
+      "source": "量子位",
+      "category": "融资",
+      "published": "2026-11-28T22:38:56+08:00",
+      "time": "22:38"
+    },
     {
       "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
       "desc": "这两天转投Gemini的有福了！",

@@ -1,17 +1,28 @@
 {
-  "generated_at": "2026-11-29T04:44:52+08:00",
-  "total_dates": 82,
-  "total_items": 1976,
+  "generated_at": "2026-11-29T16:30:17+08:00",
+  "total_dates": 83,
+  "total_items": 1984,
   "dates": [
     {
+      "date": "2026-11-29",
+      "count": 7,
+      "sources": 2,
+      "categories": {
+        "资讯": 3,
+        "机器人": 1,
+        "模型": 2,
+        "研究": 1
+      }
+    },
+    {
       "date": "2026-11-28",
-      "count": 9,
+      "count": 10,
       "sources": 3,
       "categories": {
+        "融资": 3,
         "模型": 4,
         "芯片": 2,
-        "资讯": 1,
-        "融资": 2
+        "资讯": 1
       }
     },
     {
