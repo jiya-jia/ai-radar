@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-11-30T05:09:24+08:00",
-  "total_dates": 83,
-  "total_items": 1986,
+  "generated_at": "2026-11-30T17:39:54+08:00",
+  "total_dates": 84,
+  "total_items": 1998,
   "dates": [
+    {
+      "date": "2026-11-30",
+      "count": 12,
+      "sources": 4,
+      "categories": {
+        "模型": 3,
+        "融资": 4,
+        "芯片": 2,
+        "机器人": 1,
+        "资讯": 2
+      }
+    },
     {
       "date": "2026-11-29",
       "count": 9,
