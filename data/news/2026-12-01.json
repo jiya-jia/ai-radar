@@ -1,8 +1,35 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-02T19:35:01+08:00",
-  "count": 24,
+  "generated_at": "2026-12-03T06:34:18+08:00",
+  "count": 30,
   "items": [
+    {
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "desc": "WASHINGTON, DC - DECEMBER 01: Nvidia CEO Jensen Huang (C) arrives on Capitol Hill for closed-door interviews with the House Foreign Affairs and China Select…",
+      "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "source": "The Verge AI",
+      "category": "芯片",
+      "published": "2026-12-01T23:21:28+08:00",
+      "time": "23:21"
+    },
+    {
+      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+      "desc": "“造车不是主要瓶颈了”",
+      "link": "https://www.qbitai.com/2026/12/514312.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-01T23:03:19+08:00",
+      "time": "23:03"
+    },
+    {
+      "title": "Building the next cognitive network",
+      "desc": "For decades, classical binary computing has formed the foundation of modern digital technology…",
+      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "MIT Tech Review",
+      "category": "芯片",
+      "published": "2026-12-01T23:00:00+08:00",
+      "time": "23:00"
+    },
     {
       "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
       "desc": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space…",
@@ -11,6 +38,15 @@
       "category": "芯片",
       "published": "2026-12-01T22:55:32+08:00",
       "time": "22:55"
+    },
+    {
+      "title": "Securing the enterprise with AI detection and response",
+      "desc": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email…",
+      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source": "MIT Tech Review",
+      "category": "芯片",
+      "published": "2026-12-01T21:00:00+08:00",
+      "time": "21:00"
     },
     {
       "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
@@ -38,6 +74,24 @@
       "category": "研究",
       "published": "2026-12-01T18:25:16+08:00",
       "time": "18:25"
+    },
+    {
+      "title": "地平线HSD的三年：一群人的绝地突围，和苏箐的证明之战",
+      "desc": "编者按： 中国智能驾驶的十年创新史，绕不开两个名字：地平线和Momenta。 2015年，余凯带着百度IDL那批做深度学习的人出来，决定去做芯片；2016年9月，曹旭东、夏炎从商汤出来，决定去做算法。 两拨人事出一源——都是2012年AlexNet之后，中国最早一批把深度学习当真的人…",
+      "link": "https://www.leiphone.com/category/transportation/smEWOSnOltaYHI4V.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-01T17:58:00+08:00",
+      "time": "17:58"
+    },
+    {
+      "title": "独家丨前地平线、爱芯元智高管龚惠民入局物理AI，成立观界启策",
+      "desc": "在当下的具身行业中，家庭陪伴、工厂搬运、物流分拣，是创业者切入最多的场景，有没有可能还有一些不为人知的场景，潜藏着巨大需求？ 检验检测或许是一个。 这个行业的人力结构，决定了它对自动化有着刚性需求：实验室里最耗人的环节，不是仪器分析，而是分析之前的样品前处理——过滤、消解、稀释、定容。这些过程重复、琐碎、容易出错…",
+      "link": "https://www.leiphone.com/category/robot/cvamzRihHRIwFfDo.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-01T17:46:00+08:00",
+      "time": "17:46"
     },
     {
       "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",

@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T06:34:18+08:00",
+  "count": 9,
+  "items": [
+    {
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "desc": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-03T04:46:53+08:00",
+      "time": "04:46"
+    },
+    {
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "desc": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-03T03:29:16+08:00",
+      "time": "03:29"
+    },
+    {
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "desc": "Google began rolling out its first Gemini 4 text models this fall, and now it's time for the audio models to get an upgrade…",
+      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "source": "Ars Technica",
+      "category": "模型",
+      "published": "2026-12-03T03:21:36+08:00",
+      "time": "03:21"
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "desc": "Google is launching Gemini 4 Live , the latest version of its voice AI model that the company says can respond three times faster than the previous generation…",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-03T03:01:43+08:00",
+      "time": "03:01"
+    },
+    {
+      "title": "PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验",
+      "desc": "12 月 2 日(中国，北京)，PICO 正式发布全新分体式 MR 设备 PICO Space Pro。 作为 PICO 面向空间智能时代打造的旗舰产品，PICO Space Pro 以双芯分体式架构，实现 264 克轻量化佩戴、旗舰级算力释放、全链路 AI 能力落地与全场景体验覆盖…",
+      "link": "https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-03T02:08:00+08:00",
+      "time": "02:08"
+    },
+    {
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "desc": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-03T01:02:00+08:00",
+      "time": "01:02"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "desc": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-03T00:55:23+08:00",
+      "time": "00:55"
+    },
+    {
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "desc": "Creators will be notified if Instagram detects and restricts unlabeled AI content. | Image: Meta Meta is introducing new rules to help Instagram and Facebook…",
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "source": "The Verge AI",
+      "category": "政策",
+      "published": "2026-12-03T00:00:00+08:00",
+      "time": "00:00"
+    },
+    {
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "desc": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-03T00:00:00+08:00",
+      "time": "00:00"
+    }
+  ]
+}

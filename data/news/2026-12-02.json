@@ -1,8 +1,53 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T19:35:01+08:00",
-  "count": 16,
+  "generated_at": "2026-12-03T06:34:18+08:00",
+  "count": 21,
   "items": [
+    {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "desc": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-02T22:35:00+08:00",
+      "time": "22:35"
+    },
+    {
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "desc": "Screenshots of the new activity tracker coming to OpenAI’s Dots. OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-02T22:30:00+08:00",
+      "time": "22:30"
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "desc": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-02T22:00:00+08:00",
+      "time": "22:00"
+    },
+    {
+      "title": "阿里多模态「一门三杰」：可灵盖坤、字节周畅、阿里张迪同台打擂",
+      "desc": "2026 年的 AI 视频赛道，热得发烫。而在这场混战的牌桌上，排名靠前的几家：快手可灵、字节 Seedance、阿里 HappyHorse，如果把操盘手的履历扒开，会发现一个颇有意思的巧合： 他们都出自同一个地方 —— 阿里…",
+      "link": "https://www.leiphone.com/category/industrynews/pFw8yy0M72dmUT0Q.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-02T17:46:00+08:00",
+      "time": "17:46"
+    },
+    {
+      "title": "Memories.ai沈俊潇：AI视频理解迎Claude时刻，「机器人数据」成杀手级场景丨多模态十人谈",
+      "desc": "2025 年 2 月，沈俊潇飞抵旧金山。下了飞机就开始见投资人，短短两周，他拿到多家一线美元基金的意向，最终却出人意料地婉拒了大基金，选了专注种子轮的机构，迅速敲定 800 万美元融资，正式成立了 Memories.ai。 这种反常与果断，几乎贯穿了他近几年的每一次关键抉择…",
+      "link": "https://www.leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-02T17:44:00+08:00",
+      "time": "17:44"
+    },
     {
       "title": "NeurIPS 2026 首度跨三洲办会！刘铁岩成国内高校院所特邀演讲第一人",
       "desc": "刘铁岩是首位以国内高校或科研院所的在职学者身份，在 NeurIPS 主会场进行特邀演讲的学者。 作者丨 张岂萍 编辑丨 张 驰 2026 年 12 月 6 日至 12 日，第 40 届 NeurIPS 将首次在澳大利亚举办，主会场设于悉尼国际会议中心（ICC Sydney）…",
