@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-03T06:34:18+08:00",
-  "count": 30,
+  "generated_at": "2026-12-03T23:37:20+08:00",
+  "count": 31,
   "items": [
     {
       "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
@@ -47,6 +47,15 @@
       "category": "芯片",
       "published": "2026-12-01T21:00:00+08:00",
       "time": "21:00"
+    },
+    {
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "desc": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of…",
+      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source": "MIT Tech Review",
+      "category": "芯片",
+      "published": "2026-12-01T20:00:00+08:00",
+      "time": "20:00"
     },
     {
       "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",

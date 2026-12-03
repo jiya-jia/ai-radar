@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-03T06:34:18+08:00",
-  "count": 21,
+  "generated_at": "2026-12-03T23:37:20+08:00",
+  "count": 27,
   "items": [
     {
       "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
@@ -31,6 +31,33 @@
       "time": "22:00"
     },
     {
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "desc": "人类不在，AI先替老马小播（ber）一会儿～",
+      "link": "https://www.qbitai.com/2026/12/514522.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-02T21:14:04+08:00",
+      "time": "21:14"
+    },
+    {
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "desc": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "TechCrunch AI",
+      "category": "研究",
+      "published": "2026-12-02T21:00:00+08:00",
+      "time": "21:00"
+    },
+    {
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "desc": "Favorite sources will be marked with a blue tick badge in Google’s AI Mode and AI Overviews results…",
+      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "source": "The Verge AI",
+      "category": "产品",
+      "published": "2026-12-02T20:27:57+08:00",
+      "time": "20:27"
+    },
+    {
       "title": "阿里多模态「一门三杰」：可灵盖坤、字节周畅、阿里张迪同台打擂",
       "desc": "2026 年的 AI 视频赛道，热得发烫。而在这场混战的牌桌上，排名靠前的几家：快手可灵、字节 Seedance、阿里 HappyHorse，如果把操盘手的履历扒开，会发现一个颇有意思的巧合： 他们都出自同一个地方 —— 阿里…",
       "link": "https://www.leiphone.com/category/industrynews/pFw8yy0M72dmUT0Q.html",
@@ -49,6 +76,15 @@
       "time": "17:44"
     },
     {
+      "title": "ACM MM 2026最佳论文DesignAsCode：重新定义 AI 海报设计 | GAIR Paper 153",
+      "desc": "模型先将一句设计需求拆解为版式、文字和素材规划，再将设计实现为可编辑的 HTML/CSS 代码，并根据实际渲染效果不断修正。 作者丨 张岂萍 编辑丨 张 驰 AI生成一张海报，看起来已经不算难。真正麻烦的是，生成之后还要修改。 问题在于，现有的生成方法各有短板…",
+      "link": "https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html",
+      "source": "雷峰网",
+      "category": "机器人",
+      "published": "2026-12-02T17:37:00+08:00",
+      "time": "17:37"
+    },
+    {
       "title": "NeurIPS 2026 首度跨三洲办会！刘铁岩成国内高校院所特邀演讲第一人",
       "desc": "刘铁岩是首位以国内高校或科研院所的在职学者身份，在 NeurIPS 主会场进行特邀演讲的学者。 作者丨 张岂萍 编辑丨 张 驰 2026 年 12 月 6 日至 12 日，第 40 届 NeurIPS 将首次在澳大利亚举办，主会场设于悉尼国际会议中心（ICC Sydney）…",
       "link": "https://www.leiphone.com/category/private/SFWoU0Ojav7q87zk.html",
@@ -58,6 +94,15 @@
       "time": "17:32"
     },
     {
+      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+      "desc": "一次性看懂中国人工智能的全貌",
+      "link": "https://www.qbitai.com/2026/12/514512.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-02T17:03:48+08:00",
+      "time": "17:03"
+    },
+    {
       "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
       "desc": "万亿参数，2200 Token/s",
       "link": "https://www.qbitai.com/2026/12/514404.html",
@@ -65,6 +110,15 @@
       "category": "模型",
       "published": "2026-12-02T14:22:10+08:00",
       "time": "14:22"
+    },
+    {
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "desc": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "link": "https://www.qbitai.com/2026/12/514400.html",
+      "source": "量子位",
+      "category": "融资",
+      "published": "2026-12-02T14:04:44+08:00",
+      "time": "14:04"
     },
     {
       "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",

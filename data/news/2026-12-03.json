@@ -1,8 +1,98 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T06:34:18+08:00",
-  "count": 9,
+  "generated_at": "2026-12-03T23:37:20+08:00",
+  "count": 19,
   "items": [
+    {
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "desc": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government…",
+      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-03T23:16:24+08:00",
+      "time": "23:16"
+    },
+    {
+      "title": "The head of Zocdoc is preparing for a world without websites",
+      "desc": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments…",
+      "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-03T23:00:00+08:00",
+      "time": "23:00"
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "desc": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome…",
+      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source": "MIT Tech Review",
+      "category": "研究",
+      "published": "2026-12-03T22:00:00+08:00",
+      "time": "22:00"
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "desc": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go…",
+      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Tech Review",
+      "category": "研究",
+      "published": "2026-12-03T22:00:00+08:00",
+      "time": "22:00"
+    },
+    {
+      "title": "抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片；华为给鸿蒙6万员工加薪；曝2027年家电、数码国补将取消，淘宝、京东等平台客服回应",
+      "desc": "要闻提示 1.跟我们接触毫无意义！马斯克：外星人不来地球，可能嫌弃人类太原始 2.抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片，预算至少近千亿元 3.华为给鸿蒙6万员工加工资 4.曝2027年家电、数码国补将取消…",
+      "link": "https://www.leiphone.com/category/zaobao/H7YrHIpu2DioWTLG.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-03T18:55:00+08:00",
+      "time": "18:55"
+    },
+    {
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "desc": "The Verge \" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&str…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-03T18:28:30+08:00",
+      "time": "18:28"
+    },
+    {
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "desc": "AI数据行业的游戏规则变了",
+      "link": "https://www.qbitai.com/2026/12/514545.html",
+      "source": "量子位",
+      "category": "融资",
+      "published": "2026-12-03T14:41:33+08:00",
+      "time": "14:41"
+    },
+    {
+      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+      "desc": "跻身300B量级第一梯队",
+      "link": "https://www.qbitai.com/2026/12/514531.html",
+      "source": "量子位",
+      "category": "产品",
+      "published": "2026-12-03T12:59:37+08:00",
+      "time": "12:59"
+    },
+    {
+      "title": "智谱GLM-5.4上架百度词元所",
+      "desc": "12月2日，智谱新一代旗舰模型GLM-5.4已正式上线百度词元所模型市场。据百度智能云官方消息，词元所已与智谱展开深度合作，开发者在词元所上接入GLM原厂供应资源，享受可信、可靠的模型服务…",
+      "link": "https://www.leiphone.com/category/industrynews/5CS8sYHGwUr85fgi.html",
+      "source": "雷峰网",
+      "category": "模型",
+      "published": "2026-12-03T11:44:00+08:00",
+      "time": "11:44"
+    },
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "desc": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-03T10:10:36+08:00",
+      "time": "10:10"
+    },
     {
       "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
       "desc": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
