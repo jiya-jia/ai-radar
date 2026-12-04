@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T05:22:39+08:00",
+  "count": 5,
+  "items": [
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "desc": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch AI",
+      "category": "研究",
+      "published": "2026-12-05T05:02:42+08:00",
+      "time": "05:02"
+    },
+    {
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "desc": "A cash crunch has led a humanoid robotics company to miss payroll periods and to fire one of its co-founders after he asked the CEO to repay a company loan to…",
+      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "source": "Ars Technica",
+      "category": "机器人",
+      "published": "2026-12-05T04:37:49+08:00",
+      "time": "04:37"
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society",
+      "desc": "The big AI companies are fierce competitors, and there's not a whole lot they necessarily agree on…",
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "category": "资讯",
+      "published": "2026-12-05T03:48:39+08:00",
+      "time": "03:48"
+    },
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "desc": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-05T02:52:15+08:00",
+      "time": "02:52"
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "desc": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September…",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge AI",
+      "category": "芯片",
+      "published": "2026-12-05T02:45:03+08:00",
+      "time": "02:45"
+    }
+  ]
+}

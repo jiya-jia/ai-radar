@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-04T09:53:27+08:00",
-  "count": 21,
+  "generated_at": "2026-12-05T05:22:39+08:00",
+  "count": 23,
   "items": [
     {
       "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
@@ -47,6 +47,24 @@
       "category": "研究",
       "published": "2026-12-03T22:00:00+08:00",
       "time": "22:00"
+    },
+    {
+      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "desc": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "link": "https://www.qbitai.com/2026/12/514860.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-03T21:41:53+08:00",
+      "time": "21:41"
+    },
+    {
+      "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+      "desc": "奇点真的存在",
+      "link": "https://www.qbitai.com/2026/12/514845.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-03T21:39:44+08:00",
+      "time": "21:39"
     },
     {
       "title": "抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片；华为给鸿蒙6万员工加薪；曝2027年家电、数码国补将取消，淘宝、京东等平台客服回应",

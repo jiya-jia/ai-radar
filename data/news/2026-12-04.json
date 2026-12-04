@@ -1,8 +1,80 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T09:53:27+08:00",
-  "count": 11,
+  "generated_at": "2026-12-05T05:22:39+08:00",
+  "count": 19,
   "items": [
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "desc": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-04T21:00:00+08:00",
+      "time": "21:00"
+    },
+    {
+      "title": "首批嘉宾公布：GAIR 全球人工智能与机器人大会",
+      "desc": "2016 年，AlphaGo 落下第 37 手“神之一手”，深度神经网络从默默蓄力的实验室走向公众视野，也宣告了一个十年的开端。 而这条脉络背后的土壤离不开一群人的默默耕耘：图灵奖得主姚期智以“姚班”“智班”为中国 AI 培养了一代中坚力量…",
+      "link": "https://www.leiphone.com/category/industrynews/7mePMhvvl0QO4BL8.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-04T16:45:00+08:00",
+      "time": "16:45"
+    },
+    {
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "desc": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "link": "https://www.qbitai.com/2026/12/515018.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-04T14:37:47+08:00",
+      "time": "14:37"
+    },
+    {
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "desc": "全组共用一个AI同事，超丝滑！",
+      "link": "https://www.qbitai.com/2026/12/514978.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-04T14:30:35+08:00",
+      "time": "14:30"
+    },
+    {
+      "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+      "desc": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
+      "link": "https://www.qbitai.com/2026/12/514932.html",
+      "source": "量子位",
+      "category": "融资",
+      "published": "2026-12-04T14:17:48+08:00",
+      "time": "14:17"
+    },
+    {
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "desc": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+      "link": "https://www.qbitai.com/2026/12/514926.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-04T11:57:24+08:00",
+      "time": "11:57"
+    },
+    {
+      "title": "大湾区最大 AI 顶会十年回顾：大模型高歌猛进，机器人久久为功丨GAIR 2026",
+      "desc": "2016 年的夏天，三百多人挤在一个会议厅里听 AI 方向的学者讲话。那一年，AlphaGo 刚刚击败李世石，整个行业都沉浸在“奇点要来了”的气氛里。 中国工程院院士、鹏城实验室主任高文站上台，提醒在座各位，学术界和产业界之间，沟通平台太少了。他是大会主席，也是 GAIR 的发起人之一…",
+      "link": "https://www.leiphone.com/category/ai/IOrGSTvT3wAgCOgL.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-04T11:30:00+08:00",
+      "time": "11:30"
+    },
+    {
+      "title": "巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完；DeepSeek发布AI风险管理政策；特斯拉叫停车载AI芯片项目",
+      "desc": "要闻提示 1.巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完 2.DeepSeek发布AI系统性风险管理政策 3.微信正式适配iPhone Duo！苹果折叠屏公摊大黑边消失 4.MiniMax、月之暗面开始招聘具身智能人才 5.安克创新回应3C证书暂停：系标识印刷问题…",
+      "link": "https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-04T10:12:00+08:00",
+      "time": "10:12"
+    },
     {
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "desc": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his…",
