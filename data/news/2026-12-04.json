@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T09:53:27+08:00",
+  "count": 11,
+  "items": [
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "desc": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his…",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-04T08:35:52+08:00",
+      "time": "08:35"
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "desc": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "source": "The Verge AI",
+      "category": "芯片",
+      "published": "2026-12-04T07:15:00+08:00",
+      "time": "07:15"
+    },
+    {
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "desc": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "source": "The Verge AI",
+      "category": "研究",
+      "published": "2026-12-04T06:59:14+08:00",
+      "time": "06:59"
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "desc": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-04T06:22:38+08:00",
+      "time": "06:22"
+    },
+    {
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "desc": "Amazon has begun requiring that AI-enabled children's toys go through an \"enhanced safety listing compliance\" pre-approval process before they can be sold on…",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "source": "Ars Technica",
+      "category": "资讯",
+      "published": "2026-12-04T05:38:30+08:00",
+      "time": "05:38"
+    },
+    {
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "desc": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-04T04:22:46+08:00",
+      "time": "04:22"
+    },
+    {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "desc": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-04T03:59:55+08:00",
+      "time": "03:59"
+    },
+    {
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "desc": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post…",
+      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-04T02:00:00+08:00",
+      "time": "02:00"
+    },
+    {
+      "title": "My AI shopping agent failed me on Black Friday",
+      "desc": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly…",
+      "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-04T01:42:52+08:00",
+      "time": "01:42"
+    },
+    {
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "desc": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-04T01:36:34+08:00",
+      "time": "01:36"
+    },
+    {
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "desc": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid…",
+      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-04T00:40:08+08:00",
+      "time": "00:40"
+    }
+  ]
+}

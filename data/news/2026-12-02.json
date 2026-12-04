@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-03T23:37:20+08:00",
-  "count": 27,
+  "generated_at": "2026-12-04T09:53:27+08:00",
+  "count": 30,
   "items": [
     {
       "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
@@ -40,6 +40,15 @@
       "time": "21:14"
     },
     {
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "desc": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "source": "TechCrunch AI",
+      "category": "政策",
+      "published": "2026-12-02T21:01:50+08:00",
+      "time": "21:01"
+    },
+    {
       "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
       "desc": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
       "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
@@ -56,6 +65,15 @@
       "category": "产品",
       "published": "2026-12-02T20:27:57+08:00",
       "time": "20:27"
+    },
+    {
+      "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+      "desc": "robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。 作者丨 齐铖湧 编辑丨岑 峰 半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元…",
+      "link": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-02T18:23:00+08:00",
+      "time": "18:23"
     },
     {
       "title": "阿里多模态「一门三杰」：可灵盖坤、字节周畅、阿里张迪同台打擂",
@@ -101,6 +119,15 @@
       "category": "资讯",
       "published": "2026-12-02T17:03:48+08:00",
       "time": "17:03"
+    },
+    {
+      "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+      "desc": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+      "link": "https://www.qbitai.com/2026/12/514476.html",
+      "source": "量子位",
+      "category": "产品",
+      "published": "2026-12-02T14:36:55+08:00",
+      "time": "14:36"
     },
     {
       "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",

@@ -1,8 +1,17 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T23:37:20+08:00",
-  "count": 19,
+  "generated_at": "2026-12-04T09:53:27+08:00",
+  "count": 21,
   "items": [
+    {
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "desc": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the…",
+      "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-03T23:48:02+08:00",
+      "time": "23:48"
+    },
     {
       "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
       "desc": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government…",
@@ -56,6 +65,15 @@
       "category": "资讯",
       "published": "2026-12-03T18:28:30+08:00",
       "time": "18:28"
+    },
+    {
+      "title": "车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速",
+      "desc": "秉持 “人民需要什么，五菱就造什么” 的初心，上汽通用五菱四十余年深耕商用车，沉淀下超过2200万的用户基盘、技术底蕴与供应链优势。面对未来运力的新需求，企业并未止步，而是在天舆架构的技术积累之上， 以车规级标准正向开发智慧运力平台与装备 ，为新时代奋斗者创富提供更可靠的运力支撑…",
+      "link": "https://www.leiphone.com/category/industrynews/7PFo9jeudvfkDh0H.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-03T15:08:00+08:00",
+      "time": "15:08"
     },
     {
       "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
