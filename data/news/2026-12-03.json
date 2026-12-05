@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-05T05:22:39+08:00",
-  "count": 23,
+  "generated_at": "2026-12-05T16:53:51+08:00",
+  "count": 25,
   "items": [
     {
       "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
@@ -11,6 +11,15 @@
       "category": "芯片",
       "published": "2026-12-03T23:48:02+08:00",
       "time": "23:48"
+    },
+    {
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "desc": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-03T23:17:42+08:00",
+      "time": "23:17"
     },
     {
       "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
@@ -29,6 +38,15 @@
       "category": "模型",
       "published": "2026-12-03T23:00:00+08:00",
       "time": "23:00"
+    },
+    {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "desc": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-03T22:20:33+08:00",
+      "time": "22:20"
     },
     {
       "title": "Building for two complementary modes of AI work",

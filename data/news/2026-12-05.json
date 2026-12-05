@@ -1,8 +1,26 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T05:22:39+08:00",
-  "count": 5,
+  "generated_at": "2026-12-05T16:53:51+08:00",
+  "count": 7,
   "items": [
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "desc": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-05T09:29:08+08:00",
+      "time": "09:29"
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "desc": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be…",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-05T08:14:47+08:00",
+      "time": "08:14"
+    },
     {
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "desc": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
