@@ -1,8 +1,62 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T16:53:51+08:00",
-  "count": 7,
+  "generated_at": "2026-12-06T05:08:54+08:00",
+  "count": 13,
   "items": [
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "desc": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron…",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge AI",
+      "category": "芯片",
+      "published": "2026-12-05T23:00:00+08:00",
+      "time": "23:00"
+    },
+    {
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "desc": "循环放进编码器，真的更有用吗？",
+      "link": "https://www.qbitai.com/2026/12/515552.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-05T17:22:59+08:00",
+      "time": "17:22"
+    },
+    {
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "desc": "Anthropic公开历代Claude训练底牌",
+      "link": "https://www.qbitai.com/2026/12/515539.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-05T17:19:34+08:00",
+      "time": "17:19"
+    },
+    {
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "desc": "1999年，Agent就得有记忆了",
+      "link": "https://www.qbitai.com/2026/12/515519.html",
+      "source": "量子位",
+      "category": "研究",
+      "published": "2026-12-05T17:13:19+08:00",
+      "time": "17:13"
+    },
+    {
+      "title": "Claude之父：黄仁勋是个贪婪的人",
+      "desc": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+      "link": "https://www.qbitai.com/2026/12/515393.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-05T13:16:43+08:00",
+      "time": "13:16"
+    },
+    {
+      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "desc": "同一块英伟达板子，开源手搓反杀官方TensorRT？",
+      "link": "https://www.qbitai.com/2026/12/515097.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-05T10:22:46+08:00",
+      "time": "10:22"
+    },
     {
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "desc": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",

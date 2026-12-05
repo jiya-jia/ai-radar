@@ -1,8 +1,26 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-05T16:53:51+08:00",
-  "count": 19,
+  "generated_at": "2026-12-06T05:08:54+08:00",
+  "count": 22,
   "items": [
+    {
+      "title": "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长",
+      "desc": "中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。 2026年12月4日，深圳 全球领先的消费电子、家用电器及未来科技盛会——柏林国际电子消费品展览会（IFA Berlin）今日在深圳举行媒体沟通会，聚焦中国在推动全球消费科技创新中日益重要的作用…",
+      "link": "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-04T23:08:00+08:00",
+      "time": "23:08"
+    },
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "desc": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November…",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge AI",
+      "category": "产品",
+      "published": "2026-12-04T21:57:34+08:00",
+      "time": "21:57"
+    },
     {
       "title": "The biggest obstacle to runaway AI is paying for compute",
       "desc": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
@@ -11,6 +29,15 @@
       "category": "资讯",
       "published": "2026-12-04T21:00:00+08:00",
       "time": "21:00"
+    },
+    {
+      "title": "让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划",
+      "desc": "模型进入实验室的速度，正在追上它进入办公室的速度。 作者丨 周蕾 编辑丨岑 峰 12月4日，阶跃星辰宣布正式发起“阶跃科研助力计划”（StepThesis），即日起面向高校、科研院所及企业研究机构的科研人员开放申请，让前沿模型进入真实的实验场景、计算任务与科研课题，助力科研工作…",
+      "link": "https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-04T17:35:00+08:00",
+      "time": "17:35"
     },
     {
       "title": "首批嘉宾公布：GAIR 全球人工智能与机器人大会",
