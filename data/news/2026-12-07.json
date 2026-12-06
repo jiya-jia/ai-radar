@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T05:05:13+08:00",
+  "count": 4,
+  "items": [
+    {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "desc": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-07T04:29:22+08:00",
+      "time": "04:29"
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "desc": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge AI",
+      "category": "政策",
+      "published": "2026-12-07T03:11:59+08:00",
+      "time": "03:11"
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "desc": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-07T00:32:36+08:00",
+      "time": "00:32"
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "desc": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge AI",
+      "category": "产品",
+      "published": "2026-12-07T00:21:15+08:00",
+      "time": "00:21"
+    }
+  ]
+}
