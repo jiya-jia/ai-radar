@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-06T05:08:54+08:00",
-  "count": 13,
+  "generated_at": "2026-12-06T16:40:12+08:00",
+  "count": 14,
   "items": [
     {
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -38,6 +38,15 @@
       "category": "研究",
       "published": "2026-12-05T17:13:19+08:00",
       "time": "17:13"
+    },
+    {
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "desc": "两条技术路线，寻找四维空间的反例",
+      "link": "https://www.qbitai.com/2026/12/515507.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-05T17:05:18+08:00",
+      "time": "17:05"
     },
     {
       "title": "Claude之父：黄仁勋是个贪婪的人",

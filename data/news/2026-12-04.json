@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-06T05:08:54+08:00",
-  "count": 22,
+  "generated_at": "2026-12-06T16:40:12+08:00",
+  "count": 24,
   "items": [
     {
       "title": "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长",
@@ -31,6 +31,15 @@
       "time": "21:00"
     },
     {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "desc": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists…",
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge AI",
+      "category": "融资",
+      "published": "2026-12-04T20:00:00+08:00",
+      "time": "20:00"
+    },
+    {
       "title": "让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划",
       "desc": "模型进入实验室的速度，正在追上它进入办公室的速度。 作者丨 周蕾 编辑丨岑 峰 12月4日，阶跃星辰宣布正式发起“阶跃科研助力计划”（StepThesis），即日起面向高校、科研院所及企业研究机构的科研人员开放申请，让前沿模型进入真实的实验场景、计算任务与科研课题，助力科研工作…",
       "link": "https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html",
@@ -47,6 +56,15 @@
       "category": "芯片",
       "published": "2026-12-04T16:45:00+08:00",
       "time": "16:45"
+    },
+    {
+      "title": "MiniMax M4模型上架百度词元所",
+      "desc": "12月4日，MiniMax新模型M4已正式上线百度词元所模型市场。据了解，百度词元所已与MiniMax开展深度合作，开发者在词元所上接入原厂供应资源，享受可信、可靠的模型服务。 据MiniMax官方介绍…",
+      "link": "https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-04T15:57:00+08:00",
+      "time": "15:57"
     },
     {
       "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",

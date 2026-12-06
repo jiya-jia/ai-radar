@@ -1,8 +1,35 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T05:08:54+08:00",
-  "count": 3,
+  "generated_at": "2026-12-06T16:40:12+08:00",
+  "count": 6,
   "items": [
+    {
+      "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+      "desc": "“让我们的笑容充满着青春的骄傲，让我们期待明天会更好……”当《明天会更好》的旋律在“奇迹之城”深圳的夜空响起，当舞台上下、屏幕内外亿万人的歌声汇聚成一股暖流，12月5日的这个夜晚，为“在一起，向未来”写下了一个温暖的注脚…",
+      "link": "https://www.leiphone.com/category/industrynews/y0u59NAXvmIN6Ibz.html",
+      "source": "雷峰网",
+      "category": "产品",
+      "published": "2026-12-06T14:24:00+08:00",
+      "time": "14:24"
+    },
+    {
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "desc": "Agent框架也有苦涩的教训",
+      "link": "https://www.qbitai.com/2026/12/515599.html",
+      "source": "量子位",
+      "category": "产品",
+      "published": "2026-12-06T12:13:24+08:00",
+      "time": "12:13"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "desc": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI",
+      "category": "研究",
+      "published": "2026-12-06T04:22:40+08:00",
+      "time": "04:22"
+    },
     {
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "desc": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security…",
