@@ -1,8 +1,98 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T05:05:13+08:00",
-  "count": 4,
+  "generated_at": "2026-12-07T17:38:26+08:00",
+  "count": 14,
   "items": [
+    {
+      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+      "desc": "算力基础设施发展迎来基于RSI的第三次跃迁",
+      "link": "https://www.qbitai.com/2026/12/515803.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-07T15:47:59+08:00",
+      "time": "15:47"
+    },
+    {
+      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "desc": "还有福利可以领取",
+      "link": "https://www.qbitai.com/2026/12/515753.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-07T15:21:56+08:00",
+      "time": "15:21"
+    },
+    {
+      "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+      "desc": "奥特曼：我根本没派活",
+      "link": "https://www.qbitai.com/2026/12/515687.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-07T14:21:22+08:00",
+      "time": "14:21"
+    },
+    {
+      "title": "伯克利 ICSI Pamela Wisniewski ：用 AI 防「青少年诱拐」，需注意哪 4 点？| ACM MM 2026",
+      "desc": "有时候，大模型比现实中的网络罪犯更懂心理操控。 作者丨 徐晓飞 编辑丨 张 驰 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。 点击文末 “阅读原文” ，即可报名参会…",
+      "link": "https://www.leiphone.com/category/industrynews/aeE7uQxAxoSzTI5w.html",
+      "source": "雷峰网",
+      "category": "机器人",
+      "published": "2026-12-07T14:01:00+08:00",
+      "time": "14:01"
+    },
+    {
+      "title": "奥格斯堡大学伊丽莎白·安德烈：欧洲模型到了日本，为何会「水土不服」？| ACM MM 2026",
+      "desc": "多模态大模型要“懂文化”、“懂情境”。 作者丨 徐晓飞 编辑丨张 驰 在德国，大家碰杯时习惯盯着对方的眼睛，在另一些国家却可能让人觉得冒犯；同样是“投入倾听”，法国人的肢体语言外放，而日本人的点头频率更快、微动作更密集；而在心理咨询室里，一位患者嘴上说着“恶心”、“讨厌”，脸上却挂着防御性的笑容…",
+      "link": "https://www.leiphone.com/category/industrynews/FNVInDnFnn0I9Kqs.html",
+      "source": "雷峰网",
+      "category": "机器人",
+      "published": "2026-12-07T13:57:00+08:00",
+      "time": "13:57"
+    },
+    {
+      "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+      "desc": "12 月 3 日，2026 通明湖论坛在北京经济技术开发区正式启幕。本届论坛由北京市经济和信息化局、北京经济技术开发区管理委员会、中国电子工业标准化技术协会信息技术应用创新工作委员会共同主办…",
+      "link": "https://www.leiphone.com/category/industrynews/3vPXydP6NDtirHaR.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-07T13:55:00+08:00",
+      "time": "13:55"
+    },
+    {
+      "title": "Google 又把 Agent 玩出新高度：解析分子结构、重写 17 万行代码、攻克 70 年数学难题",
+      "desc": "从 Orchestrator 拆解任务，到 Critic 寻找错误、Challenger 构造反例，Google 给 Agent 配齐了完整的科研协作链条。 作者丨 郑佳美 编辑丨岑 峰 刚刚，Google Research 展示了 Antigravity /teamwork 的一组新成果，这次 值得注意的…",
+      "link": "https://www.leiphone.com/category/ai/OmD8dLuGMtNKB82R.html",
+      "source": "雷峰网",
+      "category": "研究",
+      "published": "2026-12-07T13:42:00+08:00",
+      "time": "13:42"
+    },
+    {
+      "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+      "desc": "模型、数据、训练框架都开源了",
+      "link": "https://www.qbitai.com/2026/12/515669.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-07T12:55:49+08:00",
+      "time": "12:55"
+    },
+    {
+      "title": "具身数采的风向变了：模型公司正在成为主角",
+      "desc": "用数据的人，才最懂数据。 作者丨高景辉 编辑丨岑 峰 又是一年高交会到来。 距离上次国内的大型机器人展会（WRC）已过去三个月有余，以具身智能的迭代速度之快，三个月足以发生让人眼前一亮的新变化。 那么当下具身行业出现了哪些有意思的新趋势？雷峰网·AI科技评论来到了高交会现场，试图一看究竟…",
+      "link": "https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-07T11:16:00+08:00",
+      "time": "11:16"
+    },
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "desc": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI",
+      "category": "融资",
+      "published": "2026-12-07T05:42:49+08:00",
+      "time": "05:42"
+    },
     {
       "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
       "desc": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
