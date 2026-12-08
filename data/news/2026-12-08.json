@@ -1,8 +1,80 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T10:47:14+08:00",
-  "count": 9,
+  "generated_at": "2026-12-08T19:45:18+08:00",
+  "count": 17,
   "items": [
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "desc": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are…",
+      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-08T19:00:00+08:00",
+      "time": "19:00"
+    },
+    {
+      "title": "剪映官方插件独家上线豆包工作一周，使用次数超1000万",
+      "desc": "12月7日，豆包官方公布最新数据：自剪映官方插件独家上线豆包工作以来，一周内使用次数已超过1000万，位居豆包工作插件前列。目前，该插件已支持通过一句话调用剪映，完成视频剪辑与多轨编辑。 剪映插件（截图时间为12月4日晚，剪映插件上线一周） 据介绍，该插件将自然语言交互与剪映剪辑能力相结合…",
+      "link": "https://www.leiphone.com/category/industrynews/TlsYHTgEVF5Ag1Cw.html",
+      "source": "雷峰网",
+      "category": "模型",
+      "published": "2026-12-08T15:44:00+08:00",
+      "time": "15:44"
+    },
+    {
+      "title": "在个人终端上思考与行动｜MiniCPM5-15B-A2.5B 原生端侧智能体基座发布并开源",
+      "desc": "在真实世界的工作流中，无论是构建一个代码工程，还是推进一项多阶段研究，模型面对的都不是单步的问答，而是环环相扣的决策链条。没有强大的推理作为支撑，长程规划极易在连续的交互中偏离轨道；而缺乏对真实工具环境的广泛经验，精妙的推演也只能停留在纸面…",
+      "link": "https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-08T14:29:00+08:00",
+      "time": "14:29"
+    },
+    {
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "desc": "87美元搓出复杂3D大作",
+      "link": "https://www.qbitai.com/2026/12/515954.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-08T13:59:40+08:00",
+      "time": "13:59"
+    },
+    {
+      "title": "STEPX Neo 升级支持微信 A2A 能力：一句话让个人智能体给微信联系人发消息、打电话",
+      "desc": "12 月 8 日消息，阶跃终端旗下大模型原生智能体手机 STEPX Neo 正式支持微信 A2A 能力。经用户授权并确认后，个人智能体阶跃 Amoo 可以一句话向微信联系人发送消息、发起语音或视频通话…",
+      "link": "https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html",
+      "source": "雷峰网",
+      "category": "模型",
+      "published": "2026-12-08T11:11:00+08:00",
+      "time": "11:11"
+    },
+    {
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "desc": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "link": "https://www.qbitai.com/2026/12/515936.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-08T10:58:28+08:00",
+      "time": "10:58"
+    },
+    {
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "desc": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "link": "https://www.qbitai.com/2026/12/515914.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-08T10:50:12+08:00",
+      "time": "10:50"
+    },
+    {
+      "title": "曝质询黄仁勋的23名参议员，19人接受了Anthropic政治献金；特斯拉与SpaceX正式终止合并谈判；小米卢伟冰：手机价格还会继续上涨",
+      "desc": "要闻提示 1.质询黄仁勋的23名参议员，19人接受了Anthropic政治献金！有人收了156万元 2.小米卢伟冰：内存涨价远未结束，手机价格还会继续上涨 3.上一轮最高涨超500元！大疆 12 月中下旬或迎来第二波涨价…",
+      "link": "https://www.leiphone.com/category/zaobao/UMOQp71RNqnBNVxe.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-08T09:23:00+08:00",
+      "time": "09:23"
+    },
     {
       "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
       "desc": "做出“影像云平台+大模型”长期运营新模式",

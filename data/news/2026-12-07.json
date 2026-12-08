@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-08T10:47:14+08:00",
-  "count": 21,
+  "generated_at": "2026-12-08T19:45:18+08:00",
+  "count": 25,
   "items": [
     {
       "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
@@ -49,6 +49,15 @@
       "time": "19:21"
     },
     {
+      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+      "desc": "20万用户验证、覆盖29省招录库",
+      "link": "https://www.qbitai.com/2026/12/515849.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-07T18:21:18+08:00",
+      "time": "18:21"
+    },
+    {
       "title": "AI芯片越做越大，先进封装怎么跟？",
       "desc": "AI的快速发展，正在重新定义性能。过去，性能在很大程度上取决于算力，而算力的提升有赖于更快的晶体管、更多的晶体管和更先进的制程。但算力增加之后，如果内存不能及时把数据送给计算单元，再多的算力也很难用足。内存墙的问题再次凸显…",
       "link": "https://www.leiphone.com/category/chips/noC9EZe4zc6a67mq.html",
@@ -67,6 +76,24 @@
       "time": "17:22"
     },
     {
+      "title": "碳硅道统｜全维推演（13）‑生物‑电子混合介质勘伪：3D‑MIND实验、碳硅异构构想与证据隔离标尺",
+      "desc": "副标题-活体神经计算原型的实证边界·假说拆解·工程推演·文明风险的完整审计 面向科普受众、脑工程与AI从业者、社会文明思辨读者。 核心铁律：体外动物神经实验结论不能直接等价于人源系统定论；功能表现相似不等于底层机理同源；逻辑自洽不等于现实成立；遇到证据不足保留未知，不以猜想填补事实缺口…",
+      "link": "https://www.leiphone.com/category/industrynews/PQ27vBfd0GqpN4Pg.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-07T16:59:00+08:00",
+      "time": "16:59"
+    },
+    {
+      "title": "商汤大装置携手昆明市呈贡区，打造万P国产智算集群",
+      "desc": "12月4日-6日，2026腾冲科学家论坛举行，诺贝尔奖、图灵奖得主以及120余位院士、98位国内外大学校长在内的千余位专家学者和企业家、金融家代表齐聚腾冲，以“科学·智创世界绿引未来”为主题，共话人工智能、科技创新与产业发展…",
+      "link": "https://www.leiphone.com/category/ai/crXC0fIjlcPkjxkk.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-07T16:09:00+08:00",
+      "time": "16:09"
+    },
+    {
       "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
       "desc": "算力基础设施发展迎来基于RSI的第三次跃迁",
       "link": "https://www.qbitai.com/2026/12/515803.html",
@@ -82,6 +109,15 @@
       "source": "量子位",
       "category": "模型",
       "published": "2026-12-07T15:21:56+08:00",
+      "time": "15:21"
+    },
+    {
+      "title": "中国电信举行资本生态合作论坛，蚂蚁灵波等企业参与战略签约",
+      "desc": "近日，中国电信资本生态合作论坛上，蚂蚁灵波科技作为产业代表之一，与中国电信签署了资本生态战略合作协议。据悉，中国电信将与包括蚂蚁灵波在内的产业合作伙伴，共同探索具身智能等前沿技术在企业数字化进程中的实践，通过产投联动、生态协同，推动技术、产业与应用场景深度融合…",
+      "link": "https://www.leiphone.com/category/industrynews/1XxyZ5Ni9py4mOft.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-07T15:21:00+08:00",
       "time": "15:21"
     },
     {
