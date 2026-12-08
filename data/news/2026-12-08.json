@@ -1,8 +1,44 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T19:45:18+08:00",
-  "count": 17,
+  "generated_at": "2026-12-09T07:55:07+08:00",
+  "count": 21,
   "items": [
+    {
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "desc": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-08T23:47:40+08:00",
+      "time": "23:47"
+    },
+    {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "desc": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch AI",
+      "category": "政策",
+      "published": "2026-12-08T23:01:22+08:00",
+      "time": "23:01"
+    },
+    {
+      "title": "The Verge’s 2026 in review",
+      "desc": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12…",
+      "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-08T21:35:49+08:00",
+      "time": "21:35"
+    },
+    {
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "desc": "Elon Musk in Washington, DC, on September 29, 2026. | Photo: AFP / Getty Images The New York Times is suing Elon Musk's SpaceX for copyright infringement…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "source": "The Verge AI",
+      "category": "政策",
+      "published": "2026-12-08T19:35:34+08:00",
+      "time": "19:35"
+    },
     {
       "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
       "desc": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are…",
