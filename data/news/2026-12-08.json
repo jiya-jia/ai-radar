@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T10:47:14+08:00",
+  "count": 9,
+  "items": [
+    {
+      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+      "desc": "做出“影像云平台+大模型”长期运营新模式",
+      "link": "https://www.qbitai.com/2026/12/515891.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-08T09:01:02+08:00",
+      "time": "09:01"
+    },
+    {
+      "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+      "desc": "MiniMax M4还在发力",
+      "link": "https://www.qbitai.com/2026/12/515883.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-08T08:50:07+08:00",
+      "time": "08:50"
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "desc": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-08T07:21:34+08:00",
+      "time": "07:21"
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "desc": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-08T05:23:35+08:00",
+      "time": "05:23"
+    },
+    {
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "desc": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-08T04:00:00+08:00",
+      "time": "04:00"
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "desc": "AI is finding weaknesses in the mathematics that keeps our digital lives secure. The NSA is urging an immediate transition to stronger encryption and is…",
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Tech Review",
+      "category": "芯片",
+      "published": "2026-12-08T02:28:21+08:00",
+      "time": "02:28"
+    },
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "desc": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge AI",
+      "category": "芯片",
+      "published": "2026-12-08T02:26:12+08:00",
+      "time": "02:26"
+    },
+    {
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "desc": "For weeks, fans of Paradox Interactive's Crusader Kings 3 have been noticing that something is a little off about the writing in the game's recently released…",
+      "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "source": "Ars Technica",
+      "category": "产品",
+      "published": "2026-12-08T01:52:54+08:00",
+      "time": "01:52"
+    },
+    {
+      "title": "Ars Live: How to make sure AI benefits society",
+      "desc": "The big AI companies are fierce competitors, and there's not a whole lot they necessarily agree on…",
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica",
+      "category": "资讯",
+      "published": "2026-12-08T00:00:39+08:00",
+      "time": "00:00"
+    }
+  ]
+}

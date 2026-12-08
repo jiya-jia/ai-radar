@@ -1,8 +1,71 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T17:38:26+08:00",
-  "count": 14,
+  "generated_at": "2026-12-08T10:47:14+08:00",
+  "count": 21,
   "items": [
+    {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "desc": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts…",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch AI",
+      "category": "政策",
+      "published": "2026-12-07T23:47:33+08:00",
+      "time": "23:47"
+    },
+    {
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "desc": "It happened to me—I accidentally listened to AI music. On a recent run, I let the YouTube Music algorithm pick songs until a dance track hit my ears with…",
+      "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "source": "Ars Technica",
+      "category": "政策",
+      "published": "2026-12-07T22:27:44+08:00",
+      "time": "22:27"
+    },
+    {
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "desc": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-07T22:00:00+08:00",
+      "time": "22:00"
+    },
+    {
+      "title": "Welcome to the age of AI paranoia",
+      "desc": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-07T20:30:00+08:00",
+      "time": "20:30"
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "desc": "An arms race nobody wins: OpenAI's chief scientist Jakub Pachocki warns that without coordinated slowdowns across companies and countries, AI could produce…",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Tech Review",
+      "category": "融资",
+      "published": "2026-12-07T19:21:08+08:00",
+      "time": "19:21"
+    },
+    {
+      "title": "AI芯片越做越大，先进封装怎么跟？",
+      "desc": "AI的快速发展，正在重新定义性能。过去，性能在很大程度上取决于算力，而算力的提升有赖于更快的晶体管、更多的晶体管和更先进的制程。但算力增加之后，如果内存不能及时把数据送给计算单元，再多的算力也很难用足。内存墙的问题再次凸显…",
+      "link": "https://www.leiphone.com/category/chips/noC9EZe4zc6a67mq.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-07T18:18:00+08:00",
+      "time": "18:18"
+    },
+    {
+      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+      "desc": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
+      "link": "https://www.qbitai.com/2026/12/515845.html",
+      "source": "量子位",
+      "category": "产品",
+      "published": "2026-12-07T17:22:45+08:00",
+      "time": "17:22"
+    },
     {
       "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
       "desc": "算力基础设施发展迎来基于RSI的第三次跃迁",
