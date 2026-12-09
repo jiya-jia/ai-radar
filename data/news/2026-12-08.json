@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-09T07:55:07+08:00",
-  "count": 21,
+  "generated_at": "2026-12-09T20:30:42+08:00",
+  "count": 25,
   "items": [
     {
       "title": "Nvidia keeps finding out about chip diversion from journalists",
@@ -13,6 +13,15 @@
       "time": "23:47"
     },
     {
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "desc": "站到人与AI第一次交换意图的入口",
+      "link": "https://www.qbitai.com/2026/12/516032.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-08T23:31:18+08:00",
+      "time": "23:31"
+    },
+    {
       "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
       "desc": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
       "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
@@ -20,6 +29,15 @@
       "category": "政策",
       "published": "2026-12-08T23:01:22+08:00",
       "time": "23:01"
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+      "desc": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants…",
+      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "source": "TechCrunch AI",
+      "category": "融资",
+      "published": "2026-12-08T22:00:00+08:00",
+      "time": "22:00"
     },
     {
       "title": "The Verge’s 2026 in review",
@@ -47,6 +65,24 @@
       "category": "芯片",
       "published": "2026-12-08T19:00:00+08:00",
       "time": "19:00"
+    },
+    {
+      "title": "深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？",
+      "desc": "16 层读取完整历史支撑百万上下文，DSpark 将生成速度提升近 3 倍。 作者丨 郑佳美 编辑丨岑 峰 刚刚，亚马逊正式发布了开放权重模型 Amazon Ergo。 这次发布有一组很有意思的数字：模型总参数达到 1.1 万亿，但每个 Token 实际激活的参数只有 550 亿…",
+      "link": "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-08T18:52:00+08:00",
+      "time": "18:52"
+    },
+    {
+      "title": "马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付",
+      "desc": "近日，马斯克在特斯拉2026年度股东大会上表示，特斯拉正在启动弗里蒙特工厂的Optimus生产线，预计2027年第四季度能够规模化生产具有较高实用价值的人形机器人，并坦言规模化制造Optimus的难度至少是设计的10倍。他同时透露，目前他所知道的能够实现机器人规模化制造的竞争对手都在中国…",
+      "link": "https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html",
+      "source": "雷峰网",
+      "category": "机器人",
+      "published": "2026-12-08T16:13:00+08:00",
+      "time": "16:13"
     },
     {
       "title": "剪映官方插件独家上线豆包工作一周，使用次数超1000万",

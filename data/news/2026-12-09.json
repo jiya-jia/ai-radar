@@ -1,8 +1,62 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T07:55:07+08:00",
-  "count": 15,
+  "generated_at": "2026-12-09T20:30:42+08:00",
+  "count": 21,
   "items": [
+    {
+      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+      "desc": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+      "link": "https://www.qbitai.com/2026/12/516163.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-09T17:56:30+08:00",
+      "time": "17:56"
+    },
+    {
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "desc": "全球大模型代码能力强弱分化明显",
+      "link": "https://www.qbitai.com/2026/12/516148.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-09T17:03:07+08:00",
+      "time": "17:03"
+    },
+    {
+      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+      "desc": "代码能力专项TOP10 国模仅剩MiniMax M4",
+      "link": "https://www.qbitai.com/2026/12/516144.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-09T16:49:09+08:00",
+      "time": "16:49"
+    },
+    {
+      "title": "四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代",
+      "desc": "一个物理世界模拟器，解掉物理真实性、训练闭环、具身智能 Scaling 三道行业级大题。 作者丨幸丽娟 编辑丨岑 峰 Physical AI 的叙事，已经从“概念期”进入“落地拷问期”。 AI 走出数字世界，真正去操作、执行、完成物理世界里的真实任务。但第一步就撞上一笔铁账：物理世界的试错太贵…",
+      "link": "https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-09T14:48:00+08:00",
+      "time": "14:48"
+    },
+    {
+      "title": "Anthropic 最新研究：AI 救不起科研？文科无用论又有了新弹药",
+      "desc": "960 名研究者参与实验，项目启动量增加 14%，论文交付却没有显著变化。 作者丨郑佳美 编辑丨岑 峰 在高考文科/社会科学热度下降的大环境下，辩护的标准话术是这样的： 不是文科/社科无用，是教育陈旧、脱离产业、泛泛而谈。升级课程、拥抱技术、对接真实问题，文科/社科就能翻身…",
+      "link": "https://www.leiphone.com/category/ai/CUocKd5DpNH82Fz7.html",
+      "source": "雷峰网",
+      "category": "研究",
+      "published": "2026-12-09T14:31:00+08:00",
+      "time": "14:31"
+    },
+    {
+      "title": "奥迪未来几年将再裁员12500人；台积电、三星暂停部分中国客户的先进制程车规芯片项目；卢伟冰回应小米18定价：还在讨论，做不到4999元起",
+      "desc": "要闻提示 1.奥迪又要大裁员：计划到2030年代初再裁掉12500人！员工怒斥“这是毁灭行动” 2.台积电、三星暂停部分中国客户的先进制程车规芯片项目 3.卢伟冰回应小米18定价：还在讨论，做不到4999元起 4.字节跳动组织调整，打造以产品技术驱动的职能型组织 5.原特斯拉高管孔艳双加入小米后职位确定…",
+      "link": "https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-09T13:59:00+08:00",
+      "time": "13:59"
+    },
     {
       "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
       "desc": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't…",
