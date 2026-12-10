@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T11:56:34+08:00",
+  "count": 10,
+  "items": [
+    {
+      "title": "英矽智能CEO对话Immortal Dragons创始人：模型降至每月20美元后，AI制药的钱往哪流",
+      "desc": "本月初，英矽智能宣布，由AI发现的非阿片类止痛候选药物ISM9528完成首例人体给药。据公司披露，ISM9528针对一种全新的疼痛作用机制，其临床前数据显示止痛效果超过吗啡。 这也是AI药物发现领域近期密集进展的一个缩影。在此之前，英矽智能用于治疗特发性肺纤维化的rentosertib已推进至III期临床…",
+      "link": "https://www.leiphone.com/category/industrynews/xexltfTUIVOkoKwb.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-10T09:54:00+08:00",
+      "time": "09:54"
+    },
+    {
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "desc": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-10T08:38:14+08:00",
+      "time": "08:38"
+    },
+    {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "desc": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge AI",
+      "category": "政策",
+      "published": "2026-12-10T07:19:04+08:00",
+      "time": "07:19"
+    },
+    {
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "desc": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the…",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-10T05:48:56+08:00",
+      "time": "05:48"
+    },
+    {
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "desc": "This week, the US took its first steps toward prosecuting three men accused of helping Megaspeed and other companies smuggle Nvidia chips into China in…",
+      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "source": "Ars Technica",
+      "category": "芯片",
+      "published": "2026-12-10T05:15:28+08:00",
+      "time": "05:15"
+    },
+    {
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "desc": "Anthropic is also releasing a curated page of public artifacts.",
+      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-10T03:00:00+08:00",
+      "time": "03:00"
+    },
+    {
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "desc": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin…",
+      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-10T02:20:18+08:00",
+      "time": "02:20"
+    },
+    {
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "desc": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download…",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "source": "TechCrunch AI",
+      "category": "产品",
+      "published": "2026-12-10T01:50:19+08:00",
+      "time": "01:50"
+    },
+    {
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "desc": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-10T01:47:47+08:00",
+      "time": "01:47"
+    },
+    {
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "desc": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-10T01:34:17+08:00",
+      "time": "01:34"
+    }
+  ]
+}

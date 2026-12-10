@@ -1,8 +1,53 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T20:30:42+08:00",
-  "count": 21,
+  "generated_at": "2026-12-10T11:56:34+08:00",
+  "count": 26,
   "items": [
+    {
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "desc": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch AI",
+      "category": "融资",
+      "published": "2026-12-09T23:25:26+08:00",
+      "time": "23:25"
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "desc": "Broadly right on the numbers, wrong on the world: \"AI 2027\" has accurately predicted AI revenue, power usage, and coding capabilities — but badly…",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Tech Review",
+      "category": "融资",
+      "published": "2026-12-09T22:54:05+08:00",
+      "time": "22:54"
+    },
+    {
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "desc": "Google has launched its own breed of cute little AI helpers.",
+      "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-09T22:30:00+08:00",
+      "time": "22:30"
+    },
+    {
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "desc": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected…",
+      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-09T22:30:00+08:00",
+      "time": "22:30"
+    },
+    {
+      "title": "Fraud prevention as a catalyst for growth",
+      "desc": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses…",
+      "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Tech Review",
+      "category": "政策",
+      "published": "2026-12-09T22:22:13+08:00",
+      "time": "22:22"
+    },
     {
       "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
       "desc": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",

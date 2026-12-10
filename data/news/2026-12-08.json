@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-09T20:30:42+08:00",
-  "count": 25,
+  "generated_at": "2026-12-10T11:56:34+08:00",
+  "count": 27,
   "items": [
     {
       "title": "Nvidia keeps finding out about chip diversion from journalists",
@@ -76,6 +76,15 @@
       "time": "18:52"
     },
     {
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "desc": "12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级。即日起，用户在千问创作首次使用HappyWan生成时，可限时免费体验。 此次首发上线的HappyWan，在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级：全球首个可一次性生成 45 秒视频的生成模型…",
+      "link": "https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html",
+      "source": "雷峰网",
+      "category": "模型",
+      "published": "2026-12-08T18:52:00+08:00",
+      "time": "18:52"
+    },
+    {
       "title": "马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付",
       "desc": "近日，马斯克在特斯拉2026年度股东大会上表示，特斯拉正在启动弗里蒙特工厂的Optimus生产线，预计2027年第四季度能够规模化生产具有较高实用价值的人形机器人，并坦言规模化制造Optimus的难度至少是设计的10倍。他同时透露，目前他所知道的能够实现机器人规模化制造的竞争对手都在中国…",
       "link": "https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html",
@@ -92,6 +101,15 @@
       "category": "模型",
       "published": "2026-12-08T15:44:00+08:00",
       "time": "15:44"
+    },
+    {
+      "title": "碳硅道统｜全维推演（16）：基础研究——文明的认知根系",
+      "desc": "基础研究，常常被大众简单视作科研领域的一个细分门类。但把视角拉长，穿透实验室、产业、政策，一直延伸到文明演化的尺度，它其实是一套多层嵌套的代际认知生产巨系统。在碳-硅异构文明的分析框架之下，它也是人类碳基心智对抗硅基系统概率性熵增的关键依托。 这套系统产出的，不只有论文与实验数据…",
+      "link": "https://www.leiphone.com/category/industrynews/xgRKQ42rqPeHDxXB.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-08T15:41:00+08:00",
+      "time": "15:41"
     },
     {
       "title": "在个人终端上思考与行动｜MiniCPM5-15B-A2.5B 原生端侧智能体基座发布并开源",
