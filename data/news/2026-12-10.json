@@ -1,8 +1,62 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T11:56:34+08:00",
-  "count": 10,
+  "generated_at": "2026-12-10T23:11:56+08:00",
+  "count": 16,
   "items": [
+    {
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "desc": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-10T22:58:02+08:00",
+      "time": "22:58"
+    },
+    {
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "desc": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters. Earlier this week, I stood outside of the New York Public Library, yelling…",
+      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-10T22:00:00+08:00",
+      "time": "22:00"
+    },
+    {
+      "title": "阿里最新视频生成大模型 HappyWan 已上架百度词元所",
+      "desc": "12月10日，阿里最新视频生成大模型 HappyWan 已上架百度词元所模型市场。据了解，百度词元所正与各大模型原厂深入合作，开发者在词元所上接入原厂供应资源，享受可信、可靠的模型服务。 据阿里方面介绍，该模型在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级，可一次性生成 45 秒视频的生成模型…",
+      "link": "https://www.leiphone.com/category/industrynews/0UcINJSXFZgkC5gy.html",
+      "source": "雷峰网",
+      "category": "模型",
+      "published": "2026-12-10T17:26:00+08:00",
+      "time": "17:26"
+    },
+    {
+      "title": "银河通用 2026 生态大会：发布全尺寸双足人形机器人",
+      "desc": "王鹤：2028 年将实现具身智能的“ChatGPT 时刻”。 作者丨 邓哲敏 编辑丨 齐铖湧 12 月 9 日，北京，银河通用 2026 全球生态大会。 过去三年，银河通用一直是“大脑优先”，本体方面，G1、S1 都用轮式底盘，硬件直接采购宇树等成熟方案…",
+      "link": "https://www.leiphone.com/category/ai/RGEmXtauJfqOo8Al.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-10T17:23:00+08:00",
+      "time": "17:23"
+    },
+    {
+      "title": "让 AI Agent 接管机器人研发，是具身的 Scaling Law?",
+      "desc": "具身智能可以更加直接地受益于通用大语言模型的进步 。 作者丨 张岂萍 编辑丨 张 驰 第九届 GAIR 大会即将召开，AIR 十年之约，雷峰网集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾…",
+      "link": "https://www.leiphone.com/category/academic/BIyyJn9HfWmdvhV9.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-10T15:37:00+08:00",
+      "time": "15:37"
+    },
+    {
+      "title": "蚂蚁数科AI生态持续扩容：超100家伙伴加入，落地近1000个AI项目",
+      "desc": "随着AI加速走向产业一线，蚂蚁数科的AI生态圈也在持续扩容。记者今日在第二届蚂蚁数科生态伙伴大会上获悉，自“星澜计划”发布一年来，已有超过100家合作伙伴加入蚂蚁数科AI生态，联合落地近1000个AI项目，覆盖银行、保险、电力、汽车、零售、新能源等38个行业…",
+      "link": "https://www.leiphone.com/category/industrynews/vhG3ojXWnLZ5e8TT.html",
+      "source": "雷峰网",
+      "category": "模型",
+      "published": "2026-12-10T15:11:00+08:00",
+      "time": "15:11"
+    },
     {
       "title": "英矽智能CEO对话Immortal Dragons创始人：模型降至每月20美元后，AI制药的钱往哪流",
       "desc": "本月初，英矽智能宣布，由AI发现的非阿片类止痛候选药物ISM9528完成首例人体给药。据公司披露，ISM9528针对一种全新的疼痛作用机制，其临床前数据显示止痛效果超过吗啡。 这也是AI药物发现领域近期密集进展的一个缩影。在此之前，英矽智能用于治疗特发性肺纤维化的rentosertib已推进至III期临床…",

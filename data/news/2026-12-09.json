@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-10T11:56:34+08:00",
-  "count": 26,
+  "generated_at": "2026-12-10T23:11:56+08:00",
+  "count": 27,
   "items": [
     {
       "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
@@ -47,6 +47,15 @@
       "category": "政策",
       "published": "2026-12-09T22:22:13+08:00",
       "time": "22:22"
+    },
+    {
+      "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
+      "desc": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+      "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-09T22:00:00+08:00",
+      "time": "22:00"
     },
     {
       "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
