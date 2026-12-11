@@ -1,8 +1,53 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T14:24:40+08:00",
-  "count": 16,
+  "generated_at": "2026-12-12T00:13:36+08:00",
+  "count": 21,
   "items": [
+    {
+      "title": "Meta’s Muse Charm is a little too cute",
+      "desc": "Aw, just look at that guy. The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's…",
+      "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-11T21:00:00+08:00",
+      "time": "21:00"
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "desc": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening…",
+      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "The Verge AI",
+      "category": "芯片",
+      "published": "2026-12-11T21:00:00+08:00",
+      "time": "21:00"
+    },
+    {
+      "title": "颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM",
+      "desc": "RSI 的关键，在于找到模型与 Harness 最优配对 作者丨 高允毅 编辑丨岑 峰 大家都在追求更强的模型，更强的 Harness，但当两者各自迭代升级却不匹配，这正是 Agent 进化史上的最大“内耗”…",
+      "link": "https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html",
+      "source": "雷峰网",
+      "category": "研究",
+      "published": "2026-12-11T18:42:00+08:00",
+      "time": "18:42"
+    },
+    {
+      "title": "不动液冷系统，只换一块冷板，GPU就能再降10℃？",
+      "desc": "一个装有72颗GPU的英伟达GB300 NVL72机柜，整柜功耗可达约140kW。 这是什么概念？相当于在不到1平方米的空间里，70台2000W家用电磁炉同时开到最大功率。而AI机柜往往还需要24小时不间断运行。 面对如此惊人的功率密度，液冷已经成为新一代高密度AI服务器的基础配置之一…",
+      "link": "https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-11T16:44:00+08:00",
+      "time": "16:44"
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "desc": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-11T15:41:20+08:00",
+      "time": "15:41"
+    },
     {
       "title": "独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿",
       "desc": "公司 2026 年成立即获奇绩首轮投资，意欲将一件衣服的开发周期缩短至 3 天。 作者丨黄艳冰 编辑丨董子博 GAIR 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾…",

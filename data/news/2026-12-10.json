@@ -1,8 +1,17 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-11T14:24:40+08:00",
-  "count": 22,
+  "generated_at": "2026-12-12T00:13:36+08:00",
+  "count": 26,
   "items": [
+    {
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "desc": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch AI",
+      "category": "融资",
+      "published": "2026-12-10T23:20:13+08:00",
+      "time": "23:20"
+    },
     {
       "title": "Meet the man who designed Anthropic’s wild corporate structure",
       "desc": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term…",
@@ -31,6 +40,15 @@
       "time": "22:00"
     },
     {
+      "title": "今年市场已投放超 1100 款新车，1800 万辆大盘将成新常态？",
+      "desc": "今年前11个月，车市已投放1130款新车，平均每天3.4款。 作者 | 王瑞昊 编辑 | 张 贤 据雷峰网对懂车帝App新车上市日历的统计，今年7月至11月，国内共有500款车型上市，涵盖全新车型、改款、换代及新增版本，平均每月100款，其中，11月上新136款…",
+      "link": "https://www.leiphone.com/category/transportation/PGoNCK1ZgxQWAMLp.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-10T21:54:00+08:00",
+      "time": "21:54"
+    },
+    {
       "title": "独家丨理想AI眼镜或将独立融资，范皓宇担任负责人",
       "desc": "理想汽车内部孵化的AI眼镜Livis业务，正在筹备独立运营。 雷峰网独家获悉，理想正考虑将AI眼镜业务拆分独立，由范皓宇担任负责人，或将于2027年初启动融资。 这一调整的基础，是第一代Livis已经取得的市场进展。目前，理想第一代AI眼镜Livis累计出货量超过10万套，已完成产品从0到1的验证…",
       "link": "https://www.leiphone.com/category/transportation/0APvM4FYc5RAYGzj.html",
@@ -38,6 +56,15 @@
       "category": "融资",
       "published": "2026-12-10T21:51:00+08:00",
       "time": "21:51"
+    },
+    {
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "desc": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch AI",
+      "category": "融资",
+      "published": "2026-12-10T21:00:00+08:00",
+      "time": "21:00"
     },
     {
       "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
@@ -101,6 +128,15 @@
       "category": "模型",
       "published": "2026-12-10T15:10:13+08:00",
       "time": "15:10"
+    },
+    {
+      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+      "desc": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+      "link": "https://www.qbitai.com/2026/12/516318.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-10T14:13:21+08:00",
+      "time": "14:13"
     },
     {
       "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
