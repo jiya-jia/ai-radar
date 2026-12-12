@@ -1,15 +1,16 @@
 {
-  "generated_at": "2026-12-12T14:22:07+08:00",
+  "generated_at": "2026-12-12T23:29:02+08:00",
   "total_dates": 96,
-  "total_items": 2282,
+  "total_items": 2286,
   "dates": [
     {
       "date": "2026-12-12",
-      "count": 5,
-      "sources": 3,
+      "count": 9,
+      "sources": 4,
       "categories": {
-        "机器人": 1,
-        "芯片": 1,
+        "芯片": 2,
+        "资讯": 1,
+        "机器人": 3,
         "模型": 1,
         "政策": 1,
         "研究": 1
