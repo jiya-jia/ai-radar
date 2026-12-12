@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-12T00:13:36+08:00",
-  "count": 26,
+  "generated_at": "2026-12-12T14:22:07+08:00",
+  "count": 27,
   "items": [
     {
       "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
@@ -146,6 +146,15 @@
       "category": "机器人",
       "published": "2026-12-10T11:56:41+08:00",
       "time": "11:56"
+    },
+    {
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "desc": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-10T10:00:00+08:00",
+      "time": "10:00"
     },
     {
       "title": "英矽智能CEO对话Immortal Dragons创始人：模型降至每月20美元后，AI制药的钱往哪流",

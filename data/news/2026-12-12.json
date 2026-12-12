@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T14:22:07+08:00",
+  "count": 5,
+  "items": [
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "desc": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch AI",
+      "category": "机器人",
+      "published": "2026-12-12T08:11:21+08:00",
+      "time": "08:11"
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "desc": "Now Google's SynthID Detector can also spot C2PA content credentials , to flag more instances of AI-generated or AI-edited media, and give background on how it…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge AI",
+      "category": "芯片",
+      "published": "2026-12-12T07:13:05+08:00",
+      "time": "07:13"
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "desc": "OpenAI is rolling out GPT-6.3 Astra , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-12T03:00:00+08:00",
+      "time": "03:00"
+    },
+    {
+      "title": "Why dim software factories are the way forward",
+      "desc": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still…",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Tech Review",
+      "category": "政策",
+      "published": "2026-12-12T02:23:07+08:00",
+      "time": "02:23"
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "desc": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security…",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch AI",
+      "category": "研究",
+      "published": "2026-12-12T00:05:06+08:00",
+      "time": "00:05"
+    }
+  ]
+}

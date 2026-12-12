@@ -1,8 +1,17 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-12T00:13:36+08:00",
-  "count": 21,
+  "generated_at": "2026-12-12T14:22:07+08:00",
+  "count": 24,
   "items": [
+    {
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "desc": "两款语音模型，一并放送",
+      "link": "https://www.qbitai.com/2026/12/516661.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-11T22:12:47+08:00",
+      "time": "22:12"
+    },
     {
       "title": "Meta’s Muse Charm is a little too cute",
       "desc": "Aw, just look at that guy. The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's…",
@@ -20,6 +29,15 @@
       "category": "芯片",
       "published": "2026-12-11T21:00:00+08:00",
       "time": "21:00"
+    },
+    {
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "desc": "“部分前沿研究能力超出预期”",
+      "link": "https://www.qbitai.com/2026/12/516558.html",
+      "source": "量子位",
+      "category": "研究",
+      "published": "2026-12-11T18:59:39+08:00",
+      "time": "18:59"
     },
     {
       "title": "颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM",
@@ -47,6 +65,15 @@
       "category": "资讯",
       "published": "2026-12-11T15:41:20+08:00",
       "time": "15:41"
+    },
+    {
+      "title": "刚刚，OpenAI被曝解散了数学团队",
+      "desc": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
+      "link": "https://www.qbitai.com/2026/12/516523.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-11T13:29:48+08:00",
+      "time": "13:29"
     },
     {
       "title": "独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿",
