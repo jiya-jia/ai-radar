@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-13T13:03:48+08:00",
-  "count": 28,
+  "generated_at": "2026-12-13T22:17:38+08:00",
+  "count": 30,
   "items": [
     {
       "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
@@ -40,6 +40,15 @@
       "time": "21:00"
     },
     {
+      "title": "中国全彩 AR 突破微型化与量产瓶颈，雷鸟创新发布第四代彩色光学系统",
+      "desc": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。全新「萤火光引擎 2.0」将全彩光机体积压缩至 0.15 cm³，成为全球最小量产全彩 MicroLED 光引擎…",
+      "link": "https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-11T20:22:00+08:00",
+      "time": "20:22"
+    },
+    {
       "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
       "desc": "12月10日，小米AI眼镜Pro全新发布，搭载与蚂蚁集团共建的虹膜支付及城市伴游服务。 小米与蚂蚁集团围绕虹膜核身场景展开深度合作。用户在主动开通并授权后，可使用支持虹膜核验的“看一下支付”功能。在商家发起支付后，用户通过眼镜查看商家收款码、浏览商户与付款信息，并进行按键确认，系统完成虹膜核验后即可完成付款…",
       "link": "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html",
@@ -74,6 +83,15 @@
       "category": "资讯",
       "published": "2026-12-11T17:07:13+08:00",
       "time": "17:07"
+    },
+    {
+      "title": "27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一",
+      "desc": "当通用大模型的参数竞赛还在以\"万亿\"为单位刷新纪录时，一个只有27B参数的税务垂类模型，在CTA五科同题评测中拿到了综合第一。 具体来看，百望股份TAX Mind以647.25分、92.46%的得分率，领先Qwen4-Max、MiniMax-M4、DeepSeek-v4.1与GLM-5.4四款通用大模型…",
+      "link": "https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-11T16:56:00+08:00",
+      "time": "16:56"
     },
     {
       "title": "不动液冷系统，只换一块冷板，GPU就能再降10℃？",
