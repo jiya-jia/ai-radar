@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T23:29:02+08:00",
-  "count": 9,
+  "generated_at": "2026-12-13T13:03:48+08:00",
+  "count": 12,
   "items": [
     {
       "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
@@ -38,6 +38,33 @@
       "category": "机器人",
       "published": "2026-12-12T14:02:00+08:00",
       "time": "14:02"
+    },
+    {
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "desc": "机器人必须及时应对变化",
+      "link": "https://www.qbitai.com/2026/12/516713.html",
+      "source": "量子位",
+      "category": "机器人",
+      "published": "2026-12-12T12:21:43+08:00",
+      "time": "12:21"
+    },
+    {
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "desc": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "link": "https://www.qbitai.com/2026/12/516705.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-12T10:52:20+08:00",
+      "time": "10:52"
+    },
+    {
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "desc": "把自家生态整闭环了…",
+      "link": "https://www.qbitai.com/2026/12/516677.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-12T10:40:24+08:00",
+      "time": "10:40"
     },
     {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",

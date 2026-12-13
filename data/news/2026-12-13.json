@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T13:03:48+08:00",
+  "count": 4,
+  "items": [
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "desc": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge AI",
+      "category": "研究",
+      "published": "2026-12-13T03:13:02+08:00",
+      "time": "03:13"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "desc": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the…",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-13T02:00:00+08:00",
+      "time": "02:00"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "desc": "OpenAI reportedly missed most of its revenue targets in November.",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-13T01:27:55+08:00",
+      "time": "01:27"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "desc": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities…",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-13T01:24:57+08:00",
+      "time": "01:24"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-12T23:29:02+08:00",
-  "count": 24,
+  "generated_at": "2026-12-13T13:03:48+08:00",
+  "count": 28,
   "items": [
     {
       "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
@@ -11,6 +11,15 @@
       "category": "模型",
       "published": "2026-12-11T22:12:47+08:00",
       "time": "22:12"
+    },
+    {
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "desc": "SenseNova Realita",
+      "link": "https://www.qbitai.com/2026/12/516571.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-11T21:53:48+08:00",
+      "time": "21:53"
     },
     {
       "title": "Meta’s Muse Charm is a little too cute",
@@ -31,6 +40,15 @@
       "time": "21:00"
     },
     {
+      "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
+      "desc": "12月10日，小米AI眼镜Pro全新发布，搭载与蚂蚁集团共建的虹膜支付及城市伴游服务。 小米与蚂蚁集团围绕虹膜核身场景展开深度合作。用户在主动开通并授权后，可使用支持虹膜核验的“看一下支付”功能。在商家发起支付后，用户通过眼镜查看商家收款码、浏览商户与付款信息，并进行按键确认，系统完成虹膜核验后即可完成付款…",
+      "link": "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html",
+      "source": "雷峰网",
+      "category": "产品",
+      "published": "2026-12-11T19:29:00+08:00",
+      "time": "19:29"
+    },
+    {
       "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
       "desc": "“部分前沿研究能力超出预期”",
       "link": "https://www.qbitai.com/2026/12/516558.html",
@@ -49,6 +67,15 @@
       "time": "18:42"
     },
     {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "desc": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data , including…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-11T17:07:13+08:00",
+      "time": "17:07"
+    },
+    {
       "title": "不动液冷系统，只换一块冷板，GPU就能再降10℃？",
       "desc": "一个装有72颗GPU的英伟达GB300 NVL72机柜，整柜功耗可达约140kW。 这是什么概念？相当于在不到1平方米的空间里，70台2000W家用电磁炉同时开到最大功率。而AI机柜往往还需要24小时不间断运行。 面对如此惊人的功率密度，液冷已经成为新一代高密度AI服务器的基础配置之一…",
       "link": "https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html",
@@ -56,6 +83,15 @@
       "category": "芯片",
       "published": "2026-12-11T16:44:00+08:00",
       "time": "16:44"
+    },
+    {
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "desc": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+      "link": "https://www.qbitai.com/2026/12/516554.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-11T16:36:54+08:00",
+      "time": "16:36"
     },
     {
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
