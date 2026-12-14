@@ -1,8 +1,44 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T22:17:38+08:00",
-  "count": 8,
+  "generated_at": "2026-12-14T12:08:03+08:00",
+  "count": 14,
   "items": [
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "desc": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch AI",
+      "category": "研究",
+      "published": "2026-12-13T23:00:00+08:00",
+      "time": "23:00"
+    },
+    {
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "desc": "量子计算将以“双指数规律”增长",
+      "link": "https://www.qbitai.com/2026/12/516805.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-13T22:35:32+08:00",
+      "time": "22:35"
+    },
+    {
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "desc": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+      "link": "https://www.qbitai.com/2026/12/516849.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-13T14:52:53+08:00",
+      "time": "14:52"
+    },
+    {
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "desc": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+      "link": "https://www.qbitai.com/2026/12/516837.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-13T14:30:06+08:00",
+      "time": "14:30"
+    },
     {
       "title": "IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一",
       "desc": "近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。 追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发…",
@@ -38,6 +74,24 @@
       "category": "产品",
       "published": "2026-12-13T14:21:00+08:00",
       "time": "14:21"
+    },
+    {
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "desc": "数学家已验证",
+      "link": "https://www.qbitai.com/2026/12/516751.html",
+      "source": "量子位",
+      "category": "研究",
+      "published": "2026-12-13T11:54:26+08:00",
+      "time": "11:54"
+    },
+    {
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "desc": "奥特曼：OpenAI彻底回来了",
+      "link": "https://www.qbitai.com/2026/12/516739.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-13T11:52:06+08:00",
+      "time": "11:52"
     },
     {
       "title": "Researchers derailed AI cyberattacks with video games",
