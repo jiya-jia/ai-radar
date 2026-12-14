@@ -1,14 +1,16 @@
 {
-  "generated_at": "2026-12-14T12:08:03+08:00",
+  "generated_at": "2026-12-14T23:26:45+08:00",
   "total_dates": 98,
-  "total_items": 2313,
+  "total_items": 2320,
   "dates": [
     {
       "date": "2026-12-14",
-      "count": 4,
-      "sources": 2,
+      "count": 11,
+      "sources": 5,
       "categories": {
-        "融资": 2,
+        "芯片": 2,
+        "政策": 2,
+        "融资": 5,
         "模型": 1,
         "资讯": 1
       }

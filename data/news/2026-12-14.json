@@ -1,8 +1,71 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T12:08:03+08:00",
-  "count": 4,
+  "generated_at": "2026-12-14T23:26:45+08:00",
+  "count": 11,
   "items": [
+    {
+      "title": "Stack Overflow’s boss insists it isn’t dying",
+      "desc": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what…",
+      "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "source": "The Verge AI",
+      "category": "芯片",
+      "published": "2026-12-14T23:00:00+08:00",
+      "time": "23:00"
+    },
+    {
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "desc": "When Spirit Airlines went bankrupt, its employees probably didn't expect their workplace emails, messages, and personnel records to become a…",
+      "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "source": "Ars Technica",
+      "category": "政策",
+      "published": "2026-12-14T20:00:59+08:00",
+      "time": "20:00"
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "desc": "A new side hustle for doctors: One startup is paying physicians up to $3,000 to train AI clones of themselves…",
+      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Tech Review",
+      "category": "融资",
+      "published": "2026-12-14T18:00:00+08:00",
+      "time": "18:00"
+    },
+    {
+      "title": "物理AI赋能零碳新城建设，沧州零碳产业大会引全球瞩目",
+      "desc": "绿色转型浪潮正深刻改写全球产业版图，零碳产业园成为承载新工业体系、重塑区域竞争力的重要引擎。12月10日，以“共创零碳产业新城”为主题的2026沧州零碳产业大会在河北省沧州市举办。本届大会由全联新能源商会主办，远景科技集团承办…",
+      "link": "https://www.leiphone.com/category/transportation/j8nMsO9QbVnow0iX.html",
+      "source": "雷峰网",
+      "category": "政策",
+      "published": "2026-12-14T16:12:00+08:00",
+      "time": "16:12"
+    },
+    {
+      "title": "奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号；三星电子会长李在镕长女入职谷歌",
+      "desc": "要闻提示 1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习 2.较42万指导价降价近16万！奥迪A6L价格低至26万 3.曝腾讯员工晋升将无需答辩 4.拼多多创始人黄峥拟套现5.81亿元 5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰” 6.90后女子每天仅花3到4小时做AI视频…",
+      "link": "https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-14T14:41:00+08:00",
+      "time": "14:41"
+    },
+    {
+      "title": "独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎",
+      "desc": "AI科技评论独家获悉，近日材料物理智能引擎公司元材新界（MATARIA）完成近亿元人民币种子+轮（Seed+）融资，由鼎晖VGC与耀途资本联合领投，恒旭资本、珂玺资本跟投，点石资本担任独家财务顾问。这是继10月君联资本和小苗朗程投资数千万元种子轮后，公司在不到两个月内完成的第二轮融资…",
+      "link": "https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-14T12:35:00+08:00",
+      "time": "12:35"
+    },
+    {
+      "title": "物理AI从加速走向兑现， 德勤的关键词是\"可复制性\"",
+      "desc": "物理AI从加速走向兑现， 德勤的关键词是\"可复制性\" 12月4日，德勤管理论坛·物理AI峰会在深圳举行。德勤亚太物理人工智能卓越中心主管合伙人孙晓臻在会上给出一组反差明显的数字：目前只有5%的企业认为物理AI正在改变自身组织，这一比例预计三年内升至41%；而真正完成物理AI整合的企业仅占3%，两年内有望升至18%…",
+      "link": "https://www.leiphone.com/category/robot/xOBHPS6xshPRGsDM.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-14T12:04:00+08:00",
+      "time": "12:04"
+    },
     {
       "title": "九章云极亮相 GITEX GLOBAL 2026：算力建在本地 效率算到每瓦",
       "desc": "12月7日至11日，第46届 GITEX GLOBAL 在迪拜举行。九章云极 DataCanvas 参展，围绕主权 AI 与 AI 工厂两条主线，展示一套可在本地部署、可由本地伙伴运营、按实际用量结算的智算云能力…",
