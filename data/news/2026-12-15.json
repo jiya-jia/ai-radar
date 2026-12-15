@@ -1,8 +1,62 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T18:34:31+08:00",
-  "count": 16,
+  "generated_at": "2026-12-16T04:07:40+08:00",
+  "count": 23,
   "items": [
+    {
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "desc": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-15T23:11:14+08:00",
+      "time": "23:11"
+    },
+    {
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "desc": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-15T20:24:20+08:00",
+      "time": "20:24"
+    },
+    {
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "desc": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "source": "The Verge AI",
+      "category": "产品",
+      "published": "2026-12-15T20:00:00+08:00",
+      "time": "20:00"
+    },
+    {
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "desc": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+      "link": "https://www.qbitai.com/2026/12/517395.html",
+      "source": "量子位",
+      "category": "机器人",
+      "published": "2026-12-15T19:05:05+08:00",
+      "time": "19:05"
+    },
+    {
+      "title": "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？",
+      "desc": "2026年，人工智能正迎来尖锐的能力边界检验。大模型在语言、图像、推理领域持续突破，人形机器人在仿真环境中不断完成高难度演示。行业熟练掌握封闭数字空间的拟合能力，但当系统脱离预设条件，踏入充满噪声、参数漂移、动态扰动的物理现实，便暴露出显著能力断层：识别目标不等于理解真实接触，规划动作不等于稳定执行…",
+      "link": "https://www.leiphone.com/category/industrynews/n4lH2n0GNml6VCQZ.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-15T17:59:00+08:00",
+      "time": "17:59"
+    },
+    {
+      "title": "百川智能联手中再寿险发布个体保险风险预测大模型，推动健康险迈向“前置风险减量”新阶段",
+      "desc": "12月12日，在南开大学主办、中再寿险承办的“保险与精算四十人论坛2026年会分论坛”上，百川智能与中再寿险联合发布“个体保险风险预测大模型”及“先见-智能体”应用。基于百川生命世界模型，双方在保险场景中率先实现从传统群体风险预测向精细化个体风险预测的跨越…",
+      "link": "https://www.leiphone.com/category/industrynews/V5jshch7g8z93TGR.html",
+      "source": "雷峰网",
+      "category": "模型",
+      "published": "2026-12-15T17:12:00+08:00",
+      "time": "17:12"
+    },
     {
       "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
       "desc": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
@@ -92,6 +146,15 @@
       "category": "模型",
       "published": "2026-12-15T03:00:00+08:00",
       "time": "03:00"
+    },
+    {
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "desc": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on…",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge AI",
+      "category": "产品",
+      "published": "2026-12-15T02:32:19+08:00",
+      "time": "02:32"
     },
     {
       "title": "The AI clone economy",

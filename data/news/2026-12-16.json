@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T04:07:40+08:00",
+  "count": 8,
+  "items": [
+    {
+      "title": "AI agents are running into a busywork problem",
+      "desc": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-16T03:48:51+08:00",
+      "time": "03:48"
+    },
+    {
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "desc": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "source": "The Verge AI",
+      "category": "研究",
+      "published": "2026-12-16T03:00:00+08:00",
+      "time": "03:00"
+    },
+    {
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "desc": "Wikipedia’s publisher is grappling with significantly higher hardware costs because of competing demand from data centers…",
+      "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "source": "Ars Technica",
+      "category": "资讯",
+      "published": "2026-12-16T02:49:20+08:00",
+      "time": "02:49"
+    },
+    {
+      "title": "Muse AI now has a Windows app",
+      "desc": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store…",
+      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "source": "The Verge AI",
+      "category": "产品",
+      "published": "2026-12-16T02:46:25+08:00",
+      "time": "02:46"
+    },
+    {
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "desc": "Google's spree of AI model releases continues today with Lyria 4 , a music-generation model that can create up to five minutes of audio that some people would…",
+      "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "source": "Ars Technica",
+      "category": "芯片",
+      "published": "2026-12-16T02:00:31+08:00",
+      "time": "02:00"
+    },
+    {
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "desc": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-16T00:46:04+08:00",
+      "time": "00:46"
+    },
+    {
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "desc": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-16T00:30:00+08:00",
+      "time": "00:30"
+    },
+    {
+      "title": "Public’s new trading platform is built around AI",
+      "desc": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "source": "The Verge AI",
+      "category": "产品",
+      "published": "2026-12-16T00:03:16+08:00",
+      "time": "00:03"
+    }
+  ]
+}
