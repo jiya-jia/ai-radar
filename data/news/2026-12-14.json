@@ -1,8 +1,17 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T23:26:45+08:00",
-  "count": 11,
+  "generated_at": "2026-12-15T18:34:31+08:00",
+  "count": 19,
   "items": [
+    {
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "desc": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners -…",
+      "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "source": "The Verge AI",
+      "category": "政策",
+      "published": "2026-12-14T23:27:04+08:00",
+      "time": "23:27"
+    },
     {
       "title": "Stack Overflow’s boss insists it isn’t dying",
       "desc": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what…",
@@ -31,6 +40,15 @@
       "time": "18:00"
     },
     {
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "desc": "调库侠的尽头是手搓算子",
+      "link": "https://www.qbitai.com/2026/12/517230.html",
+      "source": "量子位",
+      "category": "产品",
+      "published": "2026-12-14T16:29:25+08:00",
+      "time": "16:29"
+    },
+    {
       "title": "物理AI赋能零碳新城建设，沧州零碳产业大会引全球瞩目",
       "desc": "绿色转型浪潮正深刻改写全球产业版图，零碳产业园成为承载新工业体系、重塑区域竞争力的重要引擎。12月10日，以“共创零碳产业新城”为主题的2026沧州零碳产业大会在河北省沧州市举办。本届大会由全联新能源商会主办，远景科技集团承办…",
       "link": "https://www.leiphone.com/category/transportation/j8nMsO9QbVnow0iX.html",
@@ -40,6 +58,33 @@
       "time": "16:12"
     },
     {
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "desc": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "link": "https://www.qbitai.com/2026/12/517224.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-14T15:38:20+08:00",
+      "time": "15:38"
+    },
+    {
+      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+      "desc": "“智效比”是模型落地的关键",
+      "link": "https://www.qbitai.com/2026/12/517194.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-14T15:28:29+08:00",
+      "time": "15:28"
+    },
+    {
+      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "desc": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+      "link": "https://www.qbitai.com/2026/12/517193.html",
+      "source": "量子位",
+      "category": "融资",
+      "published": "2026-12-14T15:27:50+08:00",
+      "time": "15:27"
+    },
+    {
       "title": "奥迪A6L价格低至26万！较42万指导价降价近16万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号；三星电子会长李在镕长女入职谷歌",
       "desc": "要闻提示 1.三星电子会长李在镕长女入职谷歌，22岁担任数据科学家，曾在高通实习 2.较42万指导价降价近16万！奥迪A6L价格低至26万 3.曝腾讯员工晋升将无需答辩 4.拼多多创始人黄峥拟套现5.81亿元 5.《黑神话：悟空》制作人实测GPT-6.3，直呼“惨绝人寰” 6.90后女子每天仅花3到4小时做AI视频…",
       "link": "https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html",
@@ -47,6 +92,24 @@
       "category": "融资",
       "published": "2026-12-14T14:41:00+08:00",
       "time": "14:41"
+    },
+    {
+      "title": "从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统",
+      "desc": "随着多模态大模型与视觉—语言—动作（VLA）模型持续演进，具身智能的落地瓶颈正从决策端转向 数据源头 。行业急需来自真实环境且 可直接用于训练的高质量数据 ，如何让采集的数据更加匹配机器人本体的需求，已成为具身智能数据环节需要突破的重要课题。 围绕这一需求，光鉴科技正式发布 Nova 第一人称具身数据系统…",
+      "link": "https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-14T14:41:00+08:00",
+      "time": "14:41"
+    },
+    {
+      "title": "港中文MMLab群英传之李怡康：技术人做投资，懂技术既是优势，也是盲区",
+      "desc": "“每个行业都是草台班子，但我依然保持敬畏。” 作者：李秋悦 编辑：吴彤 如果当初学了金融，李怡康过往人生或许全然不同。 本科他修读经济学双学位，曾计划出国攻读金融，直到2014年汤晓鸥一通招生电话，加上王晓刚后续沟通，最终留在港中文MMLab读博。他半开玩笑感慨，整个博士阶段与汤晓鸥交流总时长，或许不及当年那通电话…",
+      "link": "https://www.leiphone.com/category/ai/kyI7siv2J6d4y6wE.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-14T14:23:00+08:00",
+      "time": "14:23"
     },
     {
       "title": "独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎",
@@ -97,6 +160,15 @@
       "title": "There’s more to the AI viking slop that’s circulating the internet",
       "desc": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
       "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-14T00:00:00+08:00",
+      "time": "00:00"
+    },
+    {
+      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+      "desc": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
       "source": "TechCrunch AI",
       "category": "资讯",
       "published": "2026-12-14T00:00:00+08:00",
