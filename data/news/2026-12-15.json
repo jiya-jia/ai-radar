@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-16T20:10:51+08:00",
-  "count": 28,
+  "generated_at": "2026-12-17T05:31:08+08:00",
+  "count": 31,
   "items": [
     {
       "title": "Nvidia reportedly pauses AI chip shipments to China",
@@ -11,6 +11,15 @@
       "category": "芯片",
       "published": "2026-12-15T23:11:14+08:00",
       "time": "23:11"
+    },
+    {
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "desc": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch AI",
+      "category": "融资",
+      "published": "2026-12-15T22:00:00+08:00",
+      "time": "22:00"
     },
     {
       "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
@@ -29,6 +38,15 @@
       "category": "模型",
       "published": "2026-12-15T20:56:00+08:00",
       "time": "20:56"
+    },
+    {
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "desc": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-15T20:41:58+08:00",
+      "time": "20:41"
     },
     {
       "title": "Claude now lets you create widgets on iOS and Android",
@@ -74,6 +92,15 @@
       "category": "融资",
       "published": "2026-12-15T18:53:00+08:00",
       "time": "18:53"
+    },
+    {
+      "title": "智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？",
+      "desc": "“最近多了好几家智驾卡车公司，为什么大家在这个时间节点开始做干线运营？”近日，一位自动驾驶行业人士与《新智驾·PHYAI》交流时不禁发问。 今年11月，成立仅9个月的重卡自动驾驶公司易博图完成两轮近4亿元融资，其运营重卡数量已超过100辆；过去主营港口无人驾驶业务的斯年智驾宣布进军跨境干线物流市场…",
+      "link": "https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-15T18:45:00+08:00",
+      "time": "18:45"
     },
     {
       "title": "AI跑了200亿英里「假路」，为什么「真路」反而更值钱？",

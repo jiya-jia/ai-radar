@@ -1,8 +1,71 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T20:10:51+08:00",
-  "count": 19,
+  "generated_at": "2026-12-17T05:31:08+08:00",
+  "count": 28,
   "items": [
+    {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "desc": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-16T23:34:04+08:00",
+      "time": "23:34"
+    },
+    {
+      "title": "Bots have taken over the internet. The data confirms it",
+      "desc": "Bots now outnumber humans online — For the first time, bots account for roughly three in five web requests, according to Cloudflare's annual internet review…",
+      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Tech Review",
+      "category": "模型",
+      "published": "2026-12-16T22:00:00+08:00",
+      "time": "22:00"
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "desc": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a…",
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Tech Review",
+      "category": "研究",
+      "published": "2026-12-16T21:30:00+08:00",
+      "time": "21:30"
+    },
+    {
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "desc": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "source": "The Verge AI",
+      "category": "政策",
+      "published": "2026-12-16T21:13:06+08:00",
+      "time": "21:13"
+    },
+    {
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "desc": "Skydive is a good listener. I'm usually averse to talking to technology when a reasonable alternative exists…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-16T21:00:00+08:00",
+      "time": "21:00"
+    },
+    {
+      "title": "Making data security an advantage in the AI era",
+      "desc": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data…",
+      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Tech Review",
+      "category": "融资",
+      "published": "2026-12-16T21:00:00+08:00",
+      "time": "21:00"
+    },
+    {
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "desc": "A federal judge is considering precisely what it means to share legal documents with an AI system, under what conditions such sharing might violate judicial…",
+      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "source": "Ars Technica",
+      "category": "模型",
+      "published": "2026-12-16T20:15:53+08:00",
+      "time": "20:15"
+    },
     {
       "title": "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险",
       "desc": "Anthropic最新研究发现，在文本安全测试中表现近乎完美的大模型，接管模拟机器人后，却频频出现危险决策和隐瞒错误的行为。【雷峰网】 作者丨 冯典俊 编辑丨岑 峰 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向…",
@@ -56,6 +119,24 @@
       "category": "机器人",
       "published": "2026-12-16T11:36:00+08:00",
       "time": "11:36"
+    },
+    {
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "desc": "“每瓦吞吐量就是收入。”",
+      "link": "https://www.qbitai.com/2026/12/517511.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-16T09:18:27+08:00",
+      "time": "09:18"
+    },
+    {
+      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+      "desc": "重塑算力分配",
+      "link": "https://www.qbitai.com/2026/12/517503.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-16T08:30:35+08:00",
+      "time": "08:30"
     },
     {
       "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",

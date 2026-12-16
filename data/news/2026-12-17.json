@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T05:31:08+08:00",
+  "count": 10,
+  "items": [
+    {
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "desc": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development…",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-17T04:48:54+08:00",
+      "time": "04:48"
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "desc": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-17T04:38:07+08:00",
+      "time": "04:38"
+    },
+    {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "desc": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch AI",
+      "category": "融资",
+      "published": "2026-12-17T03:13:34+08:00",
+      "time": "03:13"
+    },
+    {
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "desc": "A shadowy operation trying to recruit foreign nationals to fight for the Russian military in Ukraine used AI-generated images, vibe-coded software, and social…",
+      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "source": "Ars Technica",
+      "category": "资讯",
+      "published": "2026-12-17T02:47:34+08:00",
+      "time": "02:47"
+    },
+    {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "desc": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-17T02:30:00+08:00",
+      "time": "02:30"
+    },
+    {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "desc": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC)…",
+      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-17T02:20:59+08:00",
+      "time": "02:20"
+    },
+    {
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "desc": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-17T02:00:00+08:00",
+      "time": "02:00"
+    },
+    {
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "desc": "On Wednesday, Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under the age of 13 and…",
+      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "source": "Ars Technica",
+      "category": "模型",
+      "published": "2026-12-17T01:49:10+08:00",
+      "time": "01:49"
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "desc": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-17T01:39:53+08:00",
+      "time": "01:39"
+    },
+    {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "desc": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-17T00:33:19+08:00",
+      "time": "00:33"
+    }
+  ]
+}
