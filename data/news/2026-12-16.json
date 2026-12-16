@@ -1,8 +1,80 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T04:07:40+08:00",
-  "count": 8,
+  "generated_at": "2026-12-16T14:20:00+08:00",
+  "count": 16,
   "items": [
+    {
+      "title": "某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14",
+      "desc": "大厂抢订的数百万张合规卡，暂停出货 据业内人士透露，国内互联网大厂原计划采购英伟达某款合规卡，数量在300万至800万张之间。大厂采购这批卡，既有满足自身算力需求的考虑，也可能利用优先拿货优势，将部分卡加价转售。 另有业内人士表示，大厂真正用于推理业务的主要是另一款72GB专业卡，此前至少有3家互联网大厂计划采购…",
+      "link": "https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-16T11:58:00+08:00",
+      "time": "11:58"
+    },
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "desc": "Muse app will be available only on iOS in India at launch",
+      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch AI",
+      "category": "产品",
+      "published": "2026-12-16T11:42:00+08:00",
+      "time": "11:42"
+    },
+    {
+      "title": "瞄准韩国市场，晶泰科技与韩国头部制药企业JW达成五年战略合作",
+      "desc": "雷峰网12月16日消息，晶泰科技宣布与韩国知名制药集团控股平台JW Holdings达成五年战略合作。双方将携手推进晶泰科技AI驱动的自主实验室平台在韩国市场的本地化推广与商业化应用，覆盖生物医药、化工材料等多元研发场景…",
+      "link": "https://www.leiphone.com/category/aihealth/x3TWlAFFN70CeDD6.html",
+      "source": "雷峰网",
+      "category": "机器人",
+      "published": "2026-12-16T11:36:00+08:00",
+      "time": "11:36"
+    },
+    {
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "desc": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch AI",
+      "category": "融资",
+      "published": "2026-12-16T07:35:00+08:00",
+      "time": "07:35"
+    },
+    {
+      "title": "Gemini’s computer use is now free on Mac",
+      "desc": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-16T05:45:14+08:00",
+      "time": "05:45"
+    },
+    {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "desc": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision…",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-16T05:34:10+08:00",
+      "time": "05:34"
+    },
+    {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "desc": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday…",
+      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "source": "The Verge AI",
+      "category": "政策",
+      "published": "2026-12-16T05:09:49+08:00",
+      "time": "05:09"
+    },
+    {
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "desc": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch AI",
+      "category": "机器人",
+      "published": "2026-12-16T04:28:45+08:00",
+      "time": "04:28"
+    },
     {
       "title": "AI agents are running into a busywork problem",
       "desc": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
