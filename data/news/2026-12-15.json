@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-16T14:20:00+08:00",
-  "count": 25,
+  "generated_at": "2026-12-16T20:10:51+08:00",
+  "count": 28,
   "items": [
     {
       "title": "Nvidia reportedly pauses AI chip shipments to China",
@@ -20,6 +20,15 @@
       "category": "模型",
       "published": "2026-12-15T21:06:02+08:00",
       "time": "21:06"
+    },
+    {
+      "title": "美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用",
+      "desc": "近日，美团上线旗下AI浏览器Tabbit 2.0版本，同时启用中文名“页问”。新版本将AI执行环境从云端延伸至本机，推出“本地任务模式”与“妙用”应用搭建功能，用户可直接在电脑上处理大文件、用一句话打造专属桌面小软件；同步上线定制首页、多账户数据隔离与全功能Linux客户端，推动AI浏览器从“能回答”迈向“帮完成”…",
+      "link": "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html",
+      "source": "雷峰网",
+      "category": "模型",
+      "published": "2026-12-15T20:56:00+08:00",
+      "time": "20:56"
     },
     {
       "title": "Claude now lets you create widgets on iOS and Android",
@@ -56,6 +65,24 @@
       "category": "机器人",
       "published": "2026-12-15T19:05:05+08:00",
       "time": "19:05"
+    },
+    {
+      "title": "景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人",
+      "desc": "2024年10月，文远知行登陆纳斯达克，成为“全球Robotaxi第一股”。如今，其业务已从Robotaxi拓展至自动驾驶巴士、环卫、配送及乘用车等多个场景。 在这些业务背后，有一支长期为算法研发提供支撑的数据团队。带领这支团队的，是文远知行001号员工霍达…",
+      "link": "https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-15T18:53:00+08:00",
+      "time": "18:53"
+    },
+    {
+      "title": "AI跑了200亿英里「假路」，为什么「真路」反而更值钱？",
+      "desc": "作为全球无人驾驶行业的标杆企业之一，截至2026年6月，Waymo的全无人驾驶行驶里程已达到2.713亿英里，而在虚拟世界，其行驶里程超过200亿英里，是前者74倍。 自动驾驶公司利用虚拟场景扩展驾驶经验，让AI反复经历现实中难以采集的长尾事件，并测试不同驾驶决策…",
+      "link": "https://www.leiphone.com/category/transportation/VX25c3PCV4slpSRI.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-15T18:40:00+08:00",
+      "time": "18:40"
     },
     {
       "title": "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？",
