@@ -1,8 +1,71 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T05:31:08+08:00",
-  "count": 10,
+  "generated_at": "2026-12-17T14:59:48+08:00",
+  "count": 17,
   "items": [
+    {
+      "title": "碳硅道统｜全维推演（21）体系自勘：反身性审查——允许尺子量出握尺人的瑕疵",
+      "desc": "《全民AI深挖计划188集》 承接第20篇《证据分级框架：文明级认知审计元方法论》 全域跨篇联动：第17篇铜-硅共晶体系、第19篇盐水阿秒干涉、第12篇心智涌现勘伪、第14篇生物-电子混合六阶审计、跨尺度生命动力学、AI算力深挖体系、具身智能、道统文稿生产规范、公域传播风控、文明分布式备份、人机冲突边界、集体认知共同体…",
+      "link": "https://www.leiphone.com/category/industrynews/vM1473XbrzZ2MA9a.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-17T11:36:00+08:00",
+      "time": "11:36"
+    },
+    {
+      "title": "碳硅道统｜全维推演（20）证据分级框架：文明级认知审计元方法论",
+      "desc": "前言 认知失真，大多不源于原始数据出错，而产生于证据流转的缝隙：观测被模型二次解读为绝对推论，文稿自带的限定边界在传播中被剥离，同源内容反复转发被误当作多源印证，共识热度被混淆为证据强度。 隐喻实体化、证据等级渗漏、跨层越界推论、群体确认偏误，在各个认知环节悄然滋生…",
+      "link": "https://www.leiphone.com/category/industrynews/mngD82KVxiRsDUix.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-17T11:35:00+08:00",
+      "time": "11:35"
+    },
+    {
+      "title": "投稿前夜险些撤稿，十年后获时间检验奖：AI对齐为何绕不开算法公平？| NeurIPS 2026",
+      "desc": "算法公平可以被转化为数学条件，却无法被压缩成一个通用指标。不同公平标准各有取舍，模型评估最终仍要回到具体任务、现实环境和受到影响的人。 作者丨 张岂萍 编辑丨张 驰 十年前，一个今天看来理所当然的问题，在机器学习圈却几乎是个无人关心的话题：算法会不会歧视人…",
+      "link": "https://www.leiphone.com/category/academic/O8l0WqwBktS0PERE.html",
+      "source": "雷峰网",
+      "category": "研究",
+      "published": "2026-12-17T11:30:00+08:00",
+      "time": "11:30"
+    },
+    {
+      "title": "SuperMimic作者廖洽源开源roto，让动作重定向不再穿模",
+      "desc": "顶会论文收官之夜交流会报名中，欢迎扫码报名。 捕捉到人类动作，不代表机器人就能照着做。 作者丨 张岂萍 编辑丨 张 驰 CoRL 2026 最佳论文《SuperMimic》第一作者 、 加州大学伯克利分校博士生廖洽源，在 GitHub 开源了新项目 roto。 这一次，他将目光投向了机器人训练前的动作数据处理环节…",
+      "link": "https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html",
+      "source": "雷峰网",
+      "category": "机器人",
+      "published": "2026-12-17T11:25:00+08:00",
+      "time": "11:25"
+    },
+    {
+      "title": "OpenAI Skydive 引爆具身圈，VLA、WAM 要完？",
+      "desc": "顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。 作者丨张岂萍 “今天看这个Skydive很兴奋呀，有了real-time CUA…",
+      "link": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-17T11:14:00+08:00",
+      "time": "11:14"
+    },
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "desc": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-17T09:09:22+08:00",
+      "time": "09:09"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "desc": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce…",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch AI",
+      "category": "研究",
+      "published": "2026-12-17T08:21:58+08:00",
+      "time": "08:21"
+    },
     {
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
       "desc": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development…",
