@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T02:13:08+08:00",
+  "count": 6,
+  "items": [
+    {
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "desc": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-18T02:12:25+08:00",
+      "time": "02:12"
+    },
+    {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "desc": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-18T02:09:35+08:00",
+      "time": "02:09"
+    },
+    {
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "desc": "The same model powering Muse's voice interactions is now available to developers.",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-18T02:00:31+08:00",
+      "time": "02:00"
+    },
+    {
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "desc": "Claude can also now live translate a conversation with another person",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-18T02:00:08+08:00",
+      "time": "02:00"
+    },
+    {
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "desc": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-18T01:42:57+08:00",
+      "time": "01:42"
+    },
+    {
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "desc": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source": "TechCrunch AI",
+      "category": "产品",
+      "published": "2026-12-18T01:00:00+08:00",
+      "time": "01:00"
+    }
+  ]
+}

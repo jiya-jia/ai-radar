@@ -1,8 +1,71 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T14:59:48+08:00",
-  "count": 17,
+  "generated_at": "2026-12-18T02:13:08+08:00",
+  "count": 24,
   "items": [
+    {
+      "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
+      "desc": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。 作者丨 郑佳美 编辑丨岑 峰 刚刚，Anthropic 公开了一个很大胆的实验：他们把 1000 个 Agent 放进同一个任务环境，不给它们现成的协作平台，让它们自己建立一套团队管理系统…",
+      "link": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html",
+      "source": "雷峰网",
+      "category": "研究",
+      "published": "2026-12-17T23:57:00+08:00",
+      "time": "23:57"
+    },
+    {
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "desc": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal…",
+      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "source": "The Verge AI",
+      "category": "融资",
+      "published": "2026-12-17T23:00:00+08:00",
+      "time": "23:00"
+    },
+    {
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "desc": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI…",
+      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge AI",
+      "category": "政策",
+      "published": "2026-12-17T21:30:00+08:00",
+      "time": "21:30"
+    },
+    {
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "desc": "There's no question that open source AI had a moment in 2026. As we enter another year that may bring further development and deployment of open models, it's…",
+      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "source": "Ars Technica",
+      "category": "研究",
+      "published": "2026-12-17T20:00:05+08:00",
+      "time": "20:00"
+    },
+    {
+      "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环",
+      "desc": "AlphaFold 3 等全原子共折叠模型的问世，看似解决了单姿态结构预测难题，但在真实的药物发现中，Apo锁定的隐蔽口袋、立体化学违规、错位的置信度打分以及“模式坍塌”，依然让实际的药物研发频频卡壳…",
+      "link": "https://www.leiphone.com/category/ai/otCfu2JvONdaOPHE.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-17T17:57:00+08:00",
+      "time": "17:57"
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "desc": "Scaling is hitting its limits: The \"bigger is better\" approach that drove AI progress is running out of road—good training data is scarce, and keeping up with…",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Tech Review",
+      "category": "融资",
+      "published": "2026-12-17T17:40:09+08:00",
+      "time": "17:40"
+    },
+    {
+      "title": "碳硅道统 AI 事故案例库 2｜智能体权限边界失效实勘：从 OpenAI 事件看 AI 安全新范式",
+      "desc": "【卷宗机器可读定级标签：PUBLICATION_CANDIDATE｜FACTUAL_REVISION_REQUIRED｜NOT_VALIDATED｜NOT_SEALED；框架性质：E3｜待验证研究纲领…",
+      "link": "https://www.leiphone.com/category/industrynews/EwkoA0dUrDZzvX5T.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-17T16:16:00+08:00",
+      "time": "16:16"
+    },
     {
       "title": "碳硅道统｜全维推演（21）体系自勘：反身性审查——允许尺子量出握尺人的瑕疵",
       "desc": "《全民AI深挖计划188集》 承接第20篇《证据分级框架：文明级认知审计元方法论》 全域跨篇联动：第17篇铜-硅共晶体系、第19篇盐水阿秒干涉、第12篇心智涌现勘伪、第14篇生物-电子混合六阶审计、跨尺度生命动力学、AI算力深挖体系、具身智能、道统文稿生产规范、公域传播风控、文明分布式备份、人机冲突边界、集体认知共同体…",
