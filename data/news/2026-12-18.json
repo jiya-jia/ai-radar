@@ -1,8 +1,53 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T14:22:56+08:00",
-  "count": 13,
+  "generated_at": "2026-12-19T01:58:40+08:00",
+  "count": 18,
   "items": [
+    {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "desc": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-18T21:00:03+08:00",
+      "time": "21:00"
+    },
+    {
+      "title": "特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报",
+      "desc": "要闻提示 1.特朗普称支持放松对华芯片管制：即便美国不卖，中国也能造好芯片 2.欧盟对字节TikTok罚款137亿元，TikTok指决定基于政治原因并将上诉 3.知名酒企宣布：因为AI，员工每周只上4.5天班…",
+      "link": "https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-18T18:48:00+08:00",
+      "time": "18:48"
+    },
+    {
+      "title": "云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人",
+      "desc": "从高德到腾讯，一位深耕地图行业十余年的亲历者，如何用AI重绘世界地图。 作者丨 李秋悦 编辑丨 吴 彤 地图行业，早已越过了创业的黄金时代。 谷歌、高德、腾讯等地图厂商用十几年乃至几十年积累的地理数据，对一家创业公司而言，如果继续沿用传统路径采集、生产和维护全球地图，无疑是一笔沉重投入…",
+      "link": "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-18T17:38:00+08:00",
+      "time": "17:38"
+    },
+    {
+      "title": "从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会",
+      "desc": "12 月 18 日，2026 火山引擎 FORCE 原动力大会 GenMedia 板块在上海世博中心举行。围绕 Seedance 视频生成模型及其创作生态，即梦、LibTV 专场的品牌方、内容团队与创作者与其他客户一并到场，覆盖影视制作、广告营销、电商短视频、游戏互动、汽车、机器人、教育、短剧出海等方向…",
+      "link": "https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html",
+      "source": "雷峰网",
+      "category": "机器人",
+      "published": "2026-12-18T17:23:00+08:00",
+      "time": "17:23"
+    },
+    {
+      "title": "GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程",
+      "desc": "12 月 18 至 19 日，第九届 GAIR 全球人工智能与机器人大会将在深圳前海华侨城 JW 万豪酒店举行。主论坛之外，大会开设五个分论坛， “空间智能与多模态”是其中之一。 雷峰网雷峰网 2026 年，让 AI 从数字世界走进物理世界，成了不少论坛共同的开场白…",
+      "link": "https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-18T14:12:00+08:00",
+      "time": "14:12"
+    },
     {
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "desc": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants…",
