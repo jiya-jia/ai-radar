@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-18T02:13:08+08:00",
-  "count": 24,
+  "generated_at": "2026-12-18T14:22:56+08:00",
+  "count": 28,
   "items": [
     {
       "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
@@ -11,6 +11,15 @@
       "category": "研究",
       "published": "2026-12-17T23:57:00+08:00",
       "time": "23:57"
+    },
+    {
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "desc": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch AI",
+      "category": "研究",
+      "published": "2026-12-17T23:21:16+08:00",
+      "time": "23:21"
     },
     {
       "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
@@ -40,6 +49,24 @@
       "time": "20:00"
     },
     {
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "desc": "国产算力生态迎来新变量",
+      "link": "https://www.qbitai.com/2026/12/517805.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-17T18:54:26+08:00",
+      "time": "18:54"
+    },
+    {
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "desc": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+      "link": "https://www.qbitai.com/2026/12/517786.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-17T18:00:11+08:00",
+      "time": "18:00"
+    },
+    {
       "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环",
       "desc": "AlphaFold 3 等全原子共折叠模型的问世，看似解决了单姿态结构预测难题，但在真实的药物发现中，Apo锁定的隐蔽口袋、立体化学违规、错位的置信度打分以及“模式坍塌”，依然让实际的药物研发频频卡壳…",
       "link": "https://www.leiphone.com/category/ai/otCfu2JvONdaOPHE.html",
@@ -47,6 +74,15 @@
       "category": "芯片",
       "published": "2026-12-17T17:57:00+08:00",
       "time": "17:57"
+    },
+    {
+      "title": "AIROB消费级四足机器人Brio首次公开亮相",
+      "desc": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+      "link": "https://www.qbitai.com/2026/12/517780.html",
+      "source": "量子位",
+      "category": "机器人",
+      "published": "2026-12-17T17:49:46+08:00",
+      "time": "17:49"
     },
     {
       "title": "These 10 charts show what changed in AI in 2026",
