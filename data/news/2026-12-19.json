@@ -1,8 +1,62 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T14:00:16+08:00",
-  "count": 10,
+  "generated_at": "2026-12-20T01:27:47+08:00",
+  "count": 16,
   "items": [
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "desc": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it…",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge AI",
+      "category": "芯片",
+      "published": "2026-12-19T23:00:00+08:00",
+      "time": "23:00"
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "desc": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people…",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge AI",
+      "category": "产品",
+      "published": "2026-12-19T22:00:00+08:00",
+      "time": "22:00"
+    },
+    {
+      "title": "基座模型时代，地平线筑起技术底座",
+      "desc": "近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。高阶智驾也在加速向主流价格带渗透，今年7-10月，10万—15万元车型的城区NOA渗透率从9%提升至14.3%。 随着城区NOA等功能逐渐普及，车企之间的功能差异不断缩小…",
+      "link": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-19T21:33:00+08:00",
+      "time": "21:33"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "desc": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge -iest stuff in the world…",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-19T21:00:00+08:00",
+      "time": "21:00"
+    },
+    {
+      "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+      "desc": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨…",
+      "link": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-19T14:45:00+08:00",
+      "time": "14:45"
+    },
+    {
+      "title": "地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭",
+      "desc": "2026年12月18日，第二届地平线技术生态大会（Horizon Together 2026）在深圳盛大开幕。大会上，地平线创始人兼CEO余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云T9L将成为全球首款量产搭载地平线星空Starry™6P舱驾融合芯片与咖咖虾KKClaw™整车智能体操作系统的车型…",
+      "link": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-19T14:37:00+08:00",
+      "time": "14:37"
+    },
     {
       "title": "地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程",
       "desc": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨…",
