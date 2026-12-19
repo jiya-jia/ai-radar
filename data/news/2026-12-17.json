@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-19T01:58:40+08:00",
-  "count": 28,
+  "generated_at": "2026-12-19T14:00:16+08:00",
+  "count": 34,
   "items": [
     {
       "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
@@ -31,6 +31,15 @@
       "time": "23:00"
     },
     {
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "desc": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed…",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-17T22:30:22+08:00",
+      "time": "22:30"
+    },
+    {
       "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
       "desc": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI…",
       "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
@@ -47,6 +56,42 @@
       "category": "研究",
       "published": "2026-12-17T20:00:05+08:00",
       "time": "20:00"
+    },
+    {
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "desc": "跨本体跨任务零样本泛化",
+      "link": "https://www.qbitai.com/2026/12/517829.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-17T19:50:19+08:00",
+      "time": "19:50"
+    },
+    {
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "desc": "24小时AI自主科研系统，完全开源",
+      "link": "https://www.qbitai.com/2026/12/517821.html",
+      "source": "量子位",
+      "category": "研究",
+      "published": "2026-12-17T19:48:44+08:00",
+      "time": "19:48"
+    },
+    {
+      "title": "多拿 1530 万不要，Character.AI 为什么不卖给孙割？",
+      "desc": "AI公司破产，用户数据正面临合规红线问题 作者丨高允毅 编辑丨岑 峰 在币圈总是“割人”的“孙割”孙宇晨，这一次被人挡在了门外。 昨天，据路透社报道，曾经的硅谷 AI 明星、海外“AI 陪伴赛道”鼻祖 Character.AI 的破产拍卖终于尘埃落定…",
+      "link": "https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-17T19:38:00+08:00",
+      "time": "19:38"
+    },
+    {
+      "title": "深圳让全球先见未来：一场 AI 硬件的 “提前上映”",
+      "desc": "12 月的深圳湾，海风里已经有了 CES 的味道。 12 月 14 日，首届 PULSE 2026 国际 AI 硬件科技大秀在深圳湾 BASE 数字艺术中心开场。距 CES 2027 开幕不到一个月…",
+      "link": "https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-17T19:23:00+08:00",
+      "time": "19:23"
     },
     {
       "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
@@ -101,6 +146,15 @@
       "category": "芯片",
       "published": "2026-12-17T16:16:00+08:00",
       "time": "16:16"
+    },
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "desc": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-17T12:53:24+08:00",
+      "time": "12:53"
     },
     {
       "title": "碳硅道统｜全维推演（21）体系自勘：反身性审查——允许尺子量出握尺人的瑕疵",

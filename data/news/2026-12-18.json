@@ -1,8 +1,17 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-19T01:58:40+08:00",
-  "count": 18,
+  "generated_at": "2026-12-19T14:00:16+08:00",
+  "count": 21,
   "items": [
+    {
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "desc": "大Bench理论是对的",
+      "link": "https://www.qbitai.com/2026/12/517972.html",
+      "source": "量子位",
+      "category": "产品",
+      "published": "2026-12-18T21:33:17+08:00",
+      "time": "21:33"
+    },
     {
       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
       "desc": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology…",
@@ -20,6 +29,24 @@
       "category": "融资",
       "published": "2026-12-18T18:48:00+08:00",
       "time": "18:48"
+    },
+    {
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "desc": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "link": "https://www.qbitai.com/2026/12/517873.html",
+      "source": "量子位",
+      "category": "机器人",
+      "published": "2026-12-18T17:38:37+08:00",
+      "time": "17:38"
+    },
+    {
+      "title": "对话陈安妮：搞破产了都要做仿生Agent",
+      "desc": "Livo要做仿生大脑。",
+      "link": "https://www.qbitai.com/2026/12/517876.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-18T17:38:27+08:00",
+      "time": "17:38"
     },
     {
       "title": "云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人",
