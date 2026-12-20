@@ -1,8 +1,17 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-20T01:27:47+08:00",
-  "count": 16,
+  "generated_at": "2026-12-20T13:59:30+08:00",
+  "count": 19,
   "items": [
+    {
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "desc": "没拍到的东西，也能被AI猜出来了！",
+      "link": "https://www.qbitai.com/2026/12/518009.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-19T23:56:44+08:00",
+      "time": "23:56"
+    },
     {
       "title": "The year AI got better, and the backlash got worse",
       "desc": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it…",
@@ -40,6 +49,15 @@
       "time": "21:00"
     },
     {
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "desc": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "link": "https://www.qbitai.com/2026/12/517999.html",
+      "source": "量子位",
+      "category": "融资",
+      "published": "2026-12-19T15:39:59+08:00",
+      "time": "15:39"
+    },
+    {
       "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
       "desc": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨…",
       "link": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
@@ -65,6 +83,15 @@
       "category": "芯片",
       "published": "2026-12-19T10:09:00+08:00",
       "time": "10:09"
+    },
+    {
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "desc": "编程成本暴降30%",
+      "link": "https://www.qbitai.com/2026/12/517989.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-19T08:38:55+08:00",
+      "time": "08:38"
     },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
