@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T05:27:32+08:00",
+  "count": 11,
+  "items": [
+    {
+      "title": "When AI can outthink us, what still makes humans special?",
+      "desc": "Every football weekend, wealth washes over the campus of the University of Notre Dame as well-heeled alumni jet back to tailgate with Touchdown Jesus —and to…",
+      "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "source": "Ars Technica",
+      "category": "产品",
+      "published": "2026-12-22T05:08:03+08:00",
+      "time": "05:08"
+    },
+    {
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "desc": "Total US solar power installations are expected to double in the next five years—and many companies are already using robots to help build new solar farms…",
+      "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "source": "Ars Technica",
+      "category": "机器人",
+      "published": "2026-12-22T04:29:59+08:00",
+      "time": "04:29"
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "desc": "Pricing will remain the same for both models.",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-22T03:30:00+08:00",
+      "time": "03:30"
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "desc": "An AI conjecture machine unsettled biologists: Anthropic released over 250 AI-generated scientific hypotheses last week, sparking fierce debate…",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Tech Review",
+      "category": "融资",
+      "published": "2026-12-22T03:26:41+08:00",
+      "time": "03:26"
+    },
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "desc": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge AI",
+      "category": "研究",
+      "published": "2026-12-22T03:00:00+08:00",
+      "time": "03:00"
+    },
+    {
+      "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+      "desc": "“把AI当外挂换不来生产力”",
+      "link": "https://www.qbitai.com/2026/12/518444.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-22T02:42:33+08:00",
+      "time": "02:42"
+    },
+    {
+      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "desc": "聚焦物理世界感知和本体控制",
+      "link": "https://www.qbitai.com/2026/12/518393.html",
+      "source": "量子位",
+      "category": "产品",
+      "published": "2026-12-22T02:26:18+08:00",
+      "time": "02:26"
+    },
+    {
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "desc": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow…",
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch AI",
+      "category": "研究",
+      "published": "2026-12-22T02:13:37+08:00",
+      "time": "02:13"
+    },
+    {
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "desc": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-22T02:05:35+08:00",
+      "time": "02:05"
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "desc": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source": "TechCrunch AI",
+      "category": "融资",
+      "published": "2026-12-22T01:00:00+08:00",
+      "time": "01:00"
+    },
+    {
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "desc": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness…",
+      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source": "TechCrunch AI",
+      "category": "芯片",
+      "published": "2026-12-22T00:42:11+08:00",
+      "time": "00:42"
+    }
+  ]
+}
