@@ -1,8 +1,26 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-21T01:36:51+08:00",
-  "count": 13,
+  "generated_at": "2026-12-21T15:01:21+08:00",
+  "count": 18,
   "items": [
+    {
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "desc": "俄罗斯方块专治顶级AI",
+      "link": "https://www.qbitai.com/2026/12/518072.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-20T20:53:41+08:00",
+      "time": "20:53"
+    },
+    {
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "desc": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+      "link": "https://www.qbitai.com/2026/12/518024.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-20T20:47:42+08:00",
+      "time": "20:47"
+    },
     {
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "desc": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming…",
@@ -29,6 +47,33 @@
       "category": "芯片",
       "published": "2026-12-20T19:12:00+08:00",
       "time": "19:12"
+    },
+    {
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "desc": "科学大模型正在突破人类感知极限",
+      "link": "https://www.qbitai.com/2026/12/518027.html",
+      "source": "量子位",
+      "category": "研究",
+      "published": "2026-12-20T17:23:58+08:00",
+      "time": "17:23"
+    },
+    {
+      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+      "desc": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
+      "link": "https://www.qbitai.com/2026/12/518022.html",
+      "source": "量子位",
+      "category": "研究",
+      "published": "2026-12-20T15:11:46+08:00",
+      "time": "15:11"
+    },
+    {
+      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+      "desc": "A社禁止外人用Claude研究预训练，自家模型却不受限",
+      "link": "https://www.qbitai.com/2026/12/518018.html",
+      "source": "量子位",
+      "category": "研究",
+      "published": "2026-12-20T15:02:36+08:00",
+      "time": "15:02"
     },
     {
       "title": "共议整车智能下一程，探索物理AI新领域，第二届地平线技术生态大会成功举办",
