@@ -1,8 +1,62 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T15:26:41+08:00",
-  "count": 20,
+  "generated_at": "2026-12-23T03:49:05+08:00",
+  "count": 26,
   "items": [
+    {
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "desc": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "link": "https://www.qbitai.com/2026/12/518852.html",
+      "source": "量子位",
+      "category": "机器人",
+      "published": "2026-12-22T20:54:47+08:00",
+      "time": "20:54"
+    },
+    {
+      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "desc": "WALL-B具身通用模型撑起复杂任务",
+      "link": "https://www.qbitai.com/2026/12/518834.html",
+      "source": "量子位",
+      "category": "机器人",
+      "published": "2026-12-22T19:40:54+08:00",
+      "time": "19:40"
+    },
+    {
+      "title": "Meta Muses can now talk to each other",
+      "desc": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals…",
+      "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-22T18:41:22+08:00",
+      "time": "18:41"
+    },
+    {
+      "title": "AI in science: 5 existential questions, answered",
+      "desc": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a…",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "MIT Tech Review",
+      "category": "机器人",
+      "published": "2026-12-22T18:00:00+08:00",
+      "time": "18:00"
+    },
+    {
+      "title": "专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇",
+      "desc": "赵云峰：谢谢主持人的介绍，也感谢本次活动的邀请。我非常荣幸能和五位技术大牛坐在一起，这是非常难得的学习机会。我是机器之心创始人赵云峰。 我们本场圆桌的主题叫“大模型巨头躬身入局：具身基座的挑战与机遇”。各位都是一线的技术负责人，我们有请各位先做一个简短的自我介绍，并讲一下我们最近在关注什么样的技术问题…",
+      "link": "https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-22T16:14:00+08:00",
+      "time": "16:14"
+    },
+    {
+      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+      "desc": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+      "link": "https://www.qbitai.com/2026/12/518786.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-22T14:31:15+08:00",
+      "time": "14:31"
+    },
     {
       "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
       "desc": "本来只是查个小漏洞，结果一路追到了1996年",

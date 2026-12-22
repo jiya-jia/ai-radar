@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T03:49:05+08:00",
+  "count": 3,
+  "items": [
+    {
+      "title": "Mathematicians challenge OpenAI to show their receipts",
+      "desc": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge AI",
+      "category": "研究",
+      "published": "2026-12-23T03:43:10+08:00",
+      "time": "03:43"
+    },
+    {
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "desc": "This week, Congress unanimously passed a sweeping package of AI chip export controls that threaten to scramble Donald Trump’s trade truce with China…",
+      "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "source": "Ars Technica",
+      "category": "芯片",
+      "published": "2026-12-23T01:20:26+08:00",
+      "time": "01:20"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "desc": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-23T00:41:50+08:00",
+      "time": "00:41"
+    }
+  ]
+}
