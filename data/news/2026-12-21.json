@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-22T05:27:32+08:00",
-  "count": 21,
+  "generated_at": "2026-12-22T15:26:41+08:00",
+  "count": 23,
   "items": [
     {
       "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
@@ -74,6 +74,24 @@
       "category": "融资",
       "published": "2026-12-21T17:20:00+08:00",
       "time": "17:20"
+    },
+    {
+      "title": "GPT-6.3 Astra，快被网友玩成「物理外挂」了",
+      "desc": "能破微信聊天马赛克？用 Ultra 试了一次成功一次失败。 作者丨 刘昱 编辑丨岑峰 GPT-6.3 Astra 最近让网友有点忙。 如果把一段钢琴演奏视频丢给 AI，你希望它做什么？有网友把一段 Jimi Hendrix（吉米・亨德里克斯）的现场演奏视频交给 6.3 Astra…",
+      "link": "https://www.leiphone.com/category/ai/c3giwNIT7JwV1sCL.html",
+      "source": "雷峰网",
+      "category": "模型",
+      "published": "2026-12-21T17:08:00+08:00",
+      "time": "17:08"
+    },
+    {
+      "title": "百度搭子11月月活突破1200万，位列AI办公智能体增速榜第一",
+      "desc": "12月21日消息，AI产品榜（AICPB）发布2026年11月桌面榜，百度搭子月活达到1229.79万，环比增长50.18%，位列国内AI办公智能体增速榜第一。月活规模方面，腾讯WorkBuddy以1779.66万位列第一，百度搭子位列第二。 在企业级AI市场，百度搭子已覆盖70余个行业、7000余家企业…",
+      "link": "https://www.leiphone.com/category/industrynews/LdBQSBtCyKapXoNk.html",
+      "source": "雷峰网",
+      "category": "产品",
+      "published": "2026-12-21T16:40:00+08:00",
+      "time": "16:40"
     },
     {
       "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",

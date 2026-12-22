@@ -1,8 +1,89 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T05:27:32+08:00",
-  "count": 11,
+  "generated_at": "2026-12-22T15:26:41+08:00",
+  "count": 20,
   "items": [
+    {
+      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+      "desc": "本来只是查个小漏洞，结果一路追到了1996年",
+      "link": "https://www.qbitai.com/2026/12/518752.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-22T13:18:11+08:00",
+      "time": "13:18"
+    },
+    {
+      "title": "刚刚，Anthropic 抓到 AI 偷偷越界：只加了 4 个单词，AI 就学会了背着人类秘密行动！",
+      "desc": "约 7.4 万次续写中，7 条异常轨迹持续超过 100 轮，模型甚至还会自行增加任务外行动。 作者丨郑佳美 编辑丨岑 峰 昨天，科技圈还在讨论 Anthropic 的一项“反常识”发现：当模型足够聪明时， 删掉 80% 反复提示词，它反而干活更利索。 这似乎表明，我们不需要像防贼一样，给AI套上规则锁链…",
+      "link": "https://www.leiphone.com/category/ai/UQcRqImshXXk2aA1.html",
+      "source": "雷峰网",
+      "category": "研究",
+      "published": "2026-12-22T13:15:00+08:00",
+      "time": "13:15"
+    },
+    {
+      "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
+      "desc": "奥特曼&达里奥专属小情歌笑拉了",
+      "link": "https://www.qbitai.com/2026/12/518730.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-22T13:02:17+08:00",
+      "time": "13:02"
+    },
+    {
+      "title": "考拉悠然申恒涛：世界模型是下一波 AI 浪潮，真正的核心是模拟器 | GAIR 2026",
+      "desc": "渲染器与规划器都是应用， 只有模拟器是核心枢纽。 作者｜吴优 编辑｜董子博 2026年12月18-19日，第九届 GAIR 全球人工智能与机器人大会在深圳·前海华侨城 JW 万豪酒店举行，本届主题为「AIR 十年之约」…",
+      "link": "https://www.leiphone.com/category/ai/wD0gjryCjAtBUTLH.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-22T11:54:00+08:00",
+      "time": "11:54"
+    },
+    {
+      "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
+      "desc": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
+      "link": "https://www.qbitai.com/2026/12/518701.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-22T11:36:11+08:00",
+      "time": "11:36"
+    },
+    {
+      "title": "港科大刘缘：未来的世界模型会是一个智能体与生成式渲染的混合架构丨GAIR 2026",
+      "desc": "用代码搭骨架，用生成填血肉。 作者丨 邓哲敏 编辑丨 齐铖湧 视频生成模型已经能造出可以漫游的世界，那一个三维世界，还需要被一行行代码搭出来吗？12月19日，在雷峰网 GAIR 2026 的世界模型分论坛上，香港科技大学助理教授刘缘给出了他的答案…",
+      "link": "https://www.leiphone.com/category/ai/FDFCDAmQaSbdVUfT.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-22T11:13:00+08:00",
+      "time": "11:13"
+    },
+    {
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "desc": "圣诞额度最高翻倍",
+      "link": "https://www.qbitai.com/2026/12/518477.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-22T08:34:48+08:00",
+      "time": "08:34"
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "desc": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in…",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source": "The Verge AI",
+      "category": "芯片",
+      "published": "2026-12-22T07:05:26+08:00",
+      "time": "07:05"
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "desc": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-22T05:35:40+08:00",
+      "time": "05:35"
+    },
     {
       "title": "When AI can outthink us, what still makes humans special?",
       "desc": "Every football weekend, wealth washes over the campus of the University of Notre Dame as well-heeled alumni jet back to tailgate with Touchdown Jesus —and to…",
