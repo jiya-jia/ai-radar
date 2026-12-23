@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T03:27:39+08:00",
+  "count": 6,
+  "items": [
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "desc": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two…",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch AI",
+      "category": "研究",
+      "published": "2026-12-24T02:51:10+08:00",
+      "time": "02:51"
+    },
+    {
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "desc": "AI-powered complaints to the Employment Tribunals in England and Wales have surged so dramatically that Judge Barry Clarke, President of the Tribunals, said…",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source": "Ars Technica",
+      "category": "资讯",
+      "published": "2026-12-24T02:30:32+08:00",
+      "time": "02:30"
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "desc": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office…",
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Tech Review",
+      "category": "融资",
+      "published": "2026-12-24T01:00:00+08:00",
+      "time": "01:00"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "desc": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-24T00:43:29+08:00",
+      "time": "00:43"
+    },
+    {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "desc": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge AI",
+      "category": "融资",
+      "published": "2026-12-24T00:07:21+08:00",
+      "time": "00:07"
+    },
+    {
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "desc": "Should the US regulate artificial intelligence software? And if so, to what end? It's a question deeply tied to national politics right now, as the Trump…",
+      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "source": "Ars Technica",
+      "category": "芯片",
+      "published": "2026-12-24T00:01:07+08:00",
+      "time": "00:01"
+    }
+  ]
+}

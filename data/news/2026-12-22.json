@@ -1,8 +1,17 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-23T14:58:40+08:00",
-  "count": 29,
+  "generated_at": "2026-12-24T03:27:39+08:00",
+  "count": 35,
   "items": [
+    {
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "desc": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-22T23:45:15+08:00",
+      "time": "23:45"
+    },
     {
       "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
       "desc": "允悲！",
@@ -11,6 +20,24 @@
       "category": "资讯",
       "published": "2026-12-22T22:06:26+08:00",
       "time": "22:06"
+    },
+    {
+      "title": "征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台",
+      "desc": "2026地平线技术生态大会期间，低速自动驾驶技术生态平台象形机器人与地平线正式签署战略合作协议。双方将结合各自在低速自动驾驶与车规级计算领域的长期积累，基于地平线征程®6系列芯片，共同推进L4级低速无人车平台升级，加快低速无人车在多类场景的规模化商业应用…",
+      "link": "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-22T21:35:00+08:00",
+      "time": "21:35"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "desc": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from…",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-22T21:27:18+08:00",
+      "time": "21:27"
     },
     {
       "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
@@ -56,6 +83,33 @@
       "category": "机器人",
       "published": "2026-12-22T18:00:00+08:00",
       "time": "18:00"
+    },
+    {
+      "title": "地平线苏治中：如何做好端侧具身智能",
+      "desc": "苏治中： 谢谢主持人的介绍，非常欢迎大家来到地平线技术生态大会。我们已经花了一天半的时间去介绍地平线和合作伙伴在汽车领域的进展，现在让我们正式进入具身智能的世界。 我是地平线研究院副院长、机器人实验室主任，苏治中。今天我分享的题目是《如何做好具身智能》。这个话题好像有点太大了，那我们把它收敛到端侧…",
+      "link": "https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-22T17:14:00+08:00",
+      "time": "17:14"
+    },
+    {
+      "title": "地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单",
+      "desc": "胡春旭：各位嘉宾下午好，很荣幸有机会跟大家分享地瓜机器人在做的事情。其实“地瓜机器人”这个名字，大家这两天应该听过不止一次了。余凯博士常戏称地瓜机器人就是地平线的“瓜”，确实没错。但我们还有另一层含义：地瓜不仅好记，更是“末日粮食”。我们希望发扬地瓜这种深扎根于地下的精神，去支撑上方各种各样的繁荣…",
+      "link": "https://www.leiphone.com/category/robot/ipJBS7ryYfl4LWXo.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-22T17:12:00+08:00",
+      "time": "17:12"
+    },
+    {
+      "title": "德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计",
+      "desc": "2026年12月21日，杭州——德睿智药（MindRank）发布Intera（Intelligence Era）生命科学基座模型体系中的结构预测模型InteraFold-2.1及技术报告…",
+      "link": "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html",
+      "source": "雷峰网",
+      "category": "研究",
+      "published": "2026-12-22T16:46:00+08:00",
+      "time": "16:46"
     },
     {
       "title": "专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇",

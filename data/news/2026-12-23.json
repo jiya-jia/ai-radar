@@ -1,8 +1,71 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T14:58:40+08:00",
-  "count": 16,
+  "generated_at": "2026-12-24T03:27:39+08:00",
+  "count": 23,
   "items": [
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "desc": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-23T23:13:22+08:00",
+      "time": "23:13"
+    },
+    {
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "desc": "从数据基座到统一训练，让具身模型更快跑起来",
+      "link": "https://www.qbitai.com/2026/12/519073.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-23T22:10:35+08:00",
+      "time": "22:10"
+    },
+    {
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "desc": "This probably isn’t what Meta meant by facial blurring. Last month, I got a strange email from Meta…",
+      "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-23T20:30:00+08:00",
+      "time": "20:30"
+    },
+    {
+      "title": "This $99 phone has a vibe-codable OS",
+      "desc": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software…",
+      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-23T18:39:56+08:00",
+      "time": "18:39"
+    },
+    {
+      "title": "盘点2026年国产大模型十大进展：月更迭代 加速创新",
+      "desc": "2026年，人工智能技术加速演进，大模型正从知识问答走向复杂推理、多模态理解和智能体执行。从年初到年末，国产大模型产品几乎月月更新，技术创新不断涌现，模型能力和应用边界持续拓展。 这一年，阿里巴巴（千问）、百度（文心）、字节跳动（豆包）、腾讯（混元）、小米（MiMo）等科技大厂…",
+      "link": "https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-23T17:26:00+08:00",
+      "time": "17:26"
+    },
+    {
+      "title": "迈特芯余浩：端侧跑大模型，主控芯片还缺什么？| GAIR 2026",
+      "desc": "2026年12月18日，由雷峰网、AI科技评论主办的「第九届GAIR全球人工智能与机器人大会」在深圳前海开幕。 当天下午，几位教授刚在主论坛上聊完如何当好企业的首席科学家，迈特芯科技创始人、南方科技大学深港微电子学院创院副院长余浩接过话题，讲起了自己创业做 AI 芯片的经历…",
+      "link": "https://www.leiphone.com/category/chips/XBd5WjGJVnw7KWyG.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-23T15:48:00+08:00",
+      "time": "15:48"
+    },
+    {
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "desc": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "link": "https://www.qbitai.com/2026/12/519046.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-23T14:35:16+08:00",
+      "time": "14:35"
+    },
     {
       "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
       "desc": "李开复2027最新AI认知分享。",
