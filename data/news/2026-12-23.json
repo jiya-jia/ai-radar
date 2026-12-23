@@ -1,8 +1,125 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T03:49:05+08:00",
-  "count": 3,
+  "generated_at": "2026-12-23T14:58:40+08:00",
+  "count": 16,
   "items": [
+    {
+      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "desc": "李开复2027最新AI认知分享。",
+      "link": "https://www.qbitai.com/2026/12/519021.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-23T13:52:33+08:00",
+      "time": "13:52"
+    },
+    {
+      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "desc": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "link": "https://www.qbitai.com/2026/12/518985.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-23T13:39:19+08:00",
+      "time": "13:39"
+    },
+    {
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "desc": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "link": "https://www.qbitai.com/2026/12/518952.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-23T13:21:23+08:00",
+      "time": "13:21"
+    },
+    {
+      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "desc": "虚拟细胞研发的新药正式进入人体试验阶段。",
+      "link": "https://www.qbitai.com/2026/12/518946.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-23T12:53:46+08:00",
+      "time": "12:53"
+    },
+    {
+      "title": "从拆掉减速器到争夺大模型供应链，本末科技在押注什么？",
+      "desc": "“本末科技未来的客户可能不止是人，也会包含一个一个跑在各家平台上的Agent。” 12月17日，本末科技创始人兼CEO张笛提出了一个颇为大胆的设想。 一家研发机器人核心零部件的企业，为什么开始考虑如何向智能体销售产品？ 在张笛看来，随着通用大模型能力不断增强…",
+      "link": "https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-23T12:23:00+08:00",
+      "time": "12:23"
+    },
+    {
+      "title": "断层领先！可灵AI 4.5 Preview模型问鼎Artificial Analysis榜单",
+      "desc": "12月23日，全球权威AI评测机构Artificial Analysis最新榜单显示，可灵AI近期推出的视频生成模型Kling 4.5 Preview在T2V（文生视频）和I2V（图生视频）榜中均位居榜首，Elo评分分别达到1269分和1246分。其中，图生视频表现尤为突出，在榜单上保持断层式领先，领先第二名达59分…",
+      "link": "https://www.leiphone.com/category/industrynews/c4FhFhIl7J0dNuV0.html",
+      "source": "雷峰网",
+      "category": "模型",
+      "published": "2026-12-23T12:23:00+08:00",
+      "time": "12:23"
+    },
+    {
+      "title": "360成立APT防御子链生态联盟，多项AI与安全生态成果集中发布",
+      "desc": "12月22日，由中国网络安全产业创新发展联盟指导、360集团主办的AI时代数字安全产业峰会暨“磐石之盾”生态伙伴交流会在北京召开。会上，360牵头成立高级持续威胁（APT）防御子链生态联盟，与中国联通发布基于端网融合的APT发现联合解决方案，并与七家生态伙伴集中签约，发布多项AI与安全联合解决方案…",
+      "link": "https://www.leiphone.com/category/industrynews/0QoeZZcrJSXlWlPk.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-23T11:49:00+08:00",
+      "time": "11:49"
+    },
+    {
+      "title": "盘点11个机器人操作Benchmark，前沿AI模型要闯过哪些关？",
+      "desc": "从桌面抓取、双臂协同、灵巧手操作，到真实机器人实测和自主编程，前沿AI模型正在面对越来越复杂的机器人操作考验。 作者丨 张岂萍 编辑丨 张 驰 人 类遥操作采集的机器人演示数据中，往往包含犹豫停顿、轨迹绕路和推进不均等次优片段…",
+      "link": "https://www.leiphone.com/category/academic/4AuZH3KgnpyDQPM5.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-23T11:27:00+08:00",
+      "time": "11:27"
+    },
+    {
+      "title": "古茗咖啡供应链、门店运营等接入千问办公，采购流程提效超50%",
+      "desc": "近日，古茗将供应链、门店运营、设备维修等咖啡业务多场景接入千问办公。在云南咖啡产区，古茗采购员借助千问办公，仅用一周便搭建起涵盖供应商报价、样品杯测、加工及入仓跟进等环节的采购工作台，推动采购流程提效超50%；在门店运营端，一线员工可通过智能体助手“小古同学”快速查询饮品配方和制作标准，及时掌握新品制作工艺…",
+      "link": "https://www.leiphone.com/category/industrynews/PBYTIJ1LifDBqv0k.html",
+      "source": "雷峰网",
+      "category": "产品",
+      "published": "2026-12-23T11:08:00+08:00",
+      "time": "11:08"
+    },
+    {
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "desc": "“已经一年没手写代码了”",
+      "link": "https://www.qbitai.com/2026/12/518900.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-23T08:07:51+08:00",
+      "time": "08:07"
+    },
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "desc": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge AI",
+      "category": "政策",
+      "published": "2026-12-23T06:54:35+08:00",
+      "time": "06:54"
+    },
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "desc": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-23T05:13:30+08:00",
+      "time": "05:13"
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "desc": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-23T04:43:51+08:00",
+      "time": "04:43"
+    },
     {
       "title": "Mathematicians challenge OpenAI to show their receipts",
       "desc": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world…",
