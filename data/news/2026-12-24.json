@@ -1,8 +1,80 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T03:27:39+08:00",
-  "count": 6,
+  "generated_at": "2026-12-24T15:13:33+08:00",
+  "count": 15,
   "items": [
+    {
+      "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+      "desc": "AI办公四强浮出水面。",
+      "link": "https://www.qbitai.com/2026/12/519165.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-24T12:46:27+08:00",
+      "time": "12:46"
+    },
+    {
+      "title": "专利维权还是流量生意？雷鸟CEO质疑同行恶劣营销",
+      "desc": "12月 23 日夜间，雷鸟创新创始人兼 CEO 李宏伟在朋友圈发文，称近期收到几位媒体朋友的提醒， 有来自深圳的同行正在通过公关公司到处找人，试图给雷鸟“扣帽子”。 他还晒出了两张聊天截图…",
+      "link": "https://www.leiphone.com/category/industrynews/L3DnJeN8q0KbjPhJ.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-24T12:14:00+08:00",
+      "time": "12:14"
+    },
+    {
+      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+      "desc": "通用AI的工业化改造",
+      "link": "https://www.qbitai.com/2026/12/519077.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-24T12:05:53+08:00",
+      "time": "12:05"
+    },
+    {
+      "title": "苏昊亮相 GAIR 2026：在具身智能的征途上，以长期主义上下求索",
+      "desc": "光刷互联网数据，刷不出物理智能。 作者丨 卢纪锴 编辑丨 齐铖湧 12 月 18 日，第九届 GAIR 全球人工智能与机器人大会在深圳前海开幕。 本次峰会上，复旦大学浩清特聘教授、通用物理智能研究院创始院长苏昊亲临现场，带来主题演讲《在具身智能的征途上，以长期主义上下求索》…",
+      "link": "https://www.leiphone.com/category/robot/5N373uzack6mXuLN.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-24T11:11:00+08:00",
+      "time": "11:11"
+    },
+    {
+      "title": "童年玩伴照进现实！元点机器人正式发布会成长的收藏级陪伴机器人 WALL·E 瓦力，迪士尼官方 IP 独家授权",
+      "desc": "12月22日，元点机器人在“瓦力领养计划”新品发布会上正式发布会成长的收藏级陪伴机器人 WALL·E 瓦力，并官宣已获得迪士尼IP官方国内独家授权。瓦力机器人以迪士尼·皮克斯电影《机器人总动员》中的瓦力为原型，真实还原了双筒眼、分节履带和熟悉的电子音…",
+      "link": "https://www.leiphone.com/category/industrynews/NTzPr0aXKpfaujDs.html",
+      "source": "雷峰网",
+      "category": "机器人",
+      "published": "2026-12-24T10:12:00+08:00",
+      "time": "10:12"
+    },
+    {
+      "title": "从0.1TOPS到500TOPS，星宸科技的AI野心有多大？",
+      "desc": "“很多朋友会问我， 星宸科技这几年是不是布局得太广？ 会不会战略不聚焦？” 12月23日，在深圳举行的2026星宸科技 Comake 开发者大会上，星宸科技董事长兼总经理林永育主动提起了外界的这一疑问。 林永育的答案是，星宸科技从一开始就不想成为某一个品类的单项冠军，而是要在端边侧主控芯片的市场，做一家平台型芯片公司…",
+      "link": "https://www.leiphone.com/category/chips/ZHRxHSkJLQj4VlP8.html",
+      "source": "雷峰网",
+      "category": "芯片",
+      "published": "2026-12-24T09:37:00+08:00",
+      "time": "09:37"
+    },
+    {
+      "title": "某AI公司推「工作禁令」：员工只能干三件事，剩下必须交给AI；腾讯混元裁员40%？知情人士回应：此为谣言；曝京东拟20-30亿元注资追觅",
+      "desc": "要闻提示 1.某AI公司推“工作禁令”：禁止员工不用AI干活，员工只能干三件事，剩下必须交给AI 2.拖欠工资318万元！深圳某游戏代投公司被罚4.5万元 3.曝京东拟 20-30 亿元注资追觅：部分可转债、部分可能是货款 4.腾讯混元裁员40%？知情人士：此前确有架构调整…",
+      "link": "https://www.leiphone.com/category/zaobao/7Xb7afKa0bzj7OOi.html",
+      "source": "雷峰网",
+      "category": "融资",
+      "published": "2026-12-24T09:17:00+08:00",
+      "time": "09:17"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "desc": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-24T06:19:38+08:00",
+      "time": "06:19"
+    },
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "desc": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two…",
@@ -20,6 +92,15 @@
       "category": "资讯",
       "published": "2026-12-24T02:30:32+08:00",
       "time": "02:30"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "desc": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-24T02:12:10+08:00",
+      "time": "02:12"
     },
     {
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
