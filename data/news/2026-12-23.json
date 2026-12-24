@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-24T15:13:33+08:00",
-  "count": 23,
+  "generated_at": "2026-12-25T03:24:20+08:00",
+  "count": 24,
   "items": [
     {
       "title": "Claude is refusing to do a ton of math now",
@@ -20,6 +20,15 @@
       "category": "模型",
       "published": "2026-12-23T22:10:35+08:00",
       "time": "22:10"
+    },
+    {
+      "title": "Friend’s AI pendant is now $999 per month",
+      "desc": "Who can put a price on friendship? | Image: Friend AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-23T22:03:21+08:00",
+      "time": "22:03"
     },
     {
       "title": "Meta is glasslighting me on smart glasses privacy",

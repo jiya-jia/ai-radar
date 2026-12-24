@@ -1,8 +1,71 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T15:13:33+08:00",
-  "count": 15,
+  "generated_at": "2026-12-25T03:24:20+08:00",
+  "count": 22,
   "items": [
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "desc": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-24T23:00:00+08:00",
+      "time": "23:00"
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "desc": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge AI",
+      "category": "政策",
+      "published": "2026-12-24T21:08:03+08:00",
+      "time": "21:08"
+    },
+    {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "desc": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge AI",
+      "category": "研究",
+      "published": "2026-12-24T18:50:37+08:00",
+      "time": "18:50"
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "desc": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son…",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Tech Review",
+      "category": "芯片",
+      "published": "2026-12-24T18:00:00+08:00",
+      "time": "18:00"
+    },
+    {
+      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
+      "desc": "开源RSI4S-Bench，实测科研Agent递归自我改进",
+      "link": "https://www.qbitai.com/2026/12/519301.html",
+      "source": "量子位",
+      "category": "研究",
+      "published": "2026-12-24T17:07:01+08:00",
+      "time": "17:07"
+    },
+    {
+      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "desc": "将大语言模型领域的强化学习方法，用到机器人操作上。",
+      "link": "https://www.qbitai.com/2026/12/519232.html",
+      "source": "量子位",
+      "category": "机器人",
+      "published": "2026-12-24T14:59:29+08:00",
+      "time": "14:59"
+    },
+    {
+      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+      "desc": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
+      "link": "https://www.qbitai.com/2026/12/519214.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-24T14:45:06+08:00",
+      "time": "14:45"
+    },
     {
       "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
       "desc": "AI办公四强浮出水面。",
