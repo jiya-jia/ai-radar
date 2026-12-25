@@ -1,8 +1,35 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T15:31:11+08:00",
-  "count": 7,
+  "generated_at": "2026-12-26T03:12:24+08:00",
+  "count": 10,
   "items": [
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "desc": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "category": "芯片",
+      "published": "2026-12-25T20:00:00+08:00",
+      "time": "20:00"
+    },
+    {
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "desc": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "link": "https://www.qbitai.com/2026/12/519501.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-25T15:33:54+08:00",
+      "time": "15:33"
+    },
+    {
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "desc": "Adam之父也差点丢饭碗",
+      "link": "https://www.qbitai.com/2026/12/519486.html",
+      "source": "量子位",
+      "category": "研究",
+      "published": "2026-12-25T15:27:55+08:00",
+      "time": "15:27"
+    },
     {
       "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
       "desc": "模型、MCP、Agent三大网关合一",

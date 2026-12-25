@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-25T15:31:11+08:00",
-  "count": 24,
+  "generated_at": "2026-12-26T03:12:24+08:00",
+  "count": 25,
   "items": [
     {
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -38,6 +38,15 @@
       "category": "芯片",
       "published": "2026-12-24T18:00:00+08:00",
       "time": "18:00"
+    },
+    {
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+      "desc": "亮出中国版“AI联合科学家”",
+      "link": "https://www.qbitai.com/2026/12/519324.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-24T17:46:28+08:00",
+      "time": "17:46"
     },
     {
       "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
