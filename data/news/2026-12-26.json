@@ -1,8 +1,26 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T15:05:03+08:00",
-  "count": 4,
+  "generated_at": "2026-12-27T01:55:27+08:00",
+  "count": 6,
   "items": [
+    {
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "desc": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "link": "https://www.qbitai.com/2026/12/519644.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-26T14:25:13+08:00",
+      "time": "14:25"
+    },
+    {
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "desc": "支持以文搜图、以图搜图及局部区域搜索。",
+      "link": "https://www.qbitai.com/2026/12/519626.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-26T14:14:29+08:00",
+      "time": "14:14"
+    },
     {
       "title": "Claude被发现偷删训练数据！A社也承认了",
       "desc": "Claude此前就被质疑故意搞砸AI研究",

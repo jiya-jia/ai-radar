@@ -1,15 +1,16 @@
 {
-  "generated_at": "2026-12-26T15:05:03+08:00",
+  "generated_at": "2026-12-27T01:55:27+08:00",
   "total_dates": 110,
-  "total_items": 2611,
+  "total_items": 2613,
   "dates": [
     {
       "date": "2026-12-26",
-      "count": 4,
+      "count": 6,
       "sources": 2,
       "categories": {
+        "芯片": 1,
+        "模型": 2,
         "研究": 1,
-        "模型": 1,
         "资讯": 1,
         "政策": 1
       }
