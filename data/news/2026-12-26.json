@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T15:05:03+08:00",
+  "count": 4,
+  "items": [
+    {
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "desc": "Claude此前就被质疑故意搞砸AI研究",
+      "link": "https://www.qbitai.com/2026/12/519593.html",
+      "source": "量子位",
+      "category": "研究",
+      "published": "2026-12-26T09:57:19+08:00",
+      "time": "09:57"
+    },
+    {
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "desc": "6.3 Astra薅羊毛，薅了个寂寞",
+      "link": "https://www.qbitai.com/2026/12/519541.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-26T09:53:26+08:00",
+      "time": "09:53"
+    },
+    {
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "desc": "产业AI走向去中心化",
+      "link": "https://www.qbitai.com/2026/12/519504.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-26T09:41:15+08:00",
+      "time": "09:41"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "desc": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could…",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "category": "政策",
+      "published": "2026-12-26T07:25:29+08:00",
+      "time": "07:25"
+    }
+  ]
+}
