@@ -1,17 +1,27 @@
 {
-  "generated_at": "2026-12-27T14:57:10+08:00",
-  "total_dates": 110,
-  "total_items": 2613,
+  "generated_at": "2026-12-28T02:21:08+08:00",
+  "total_dates": 111,
+  "total_items": 2623,
   "dates": [
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "count": 6,
       "sources": 2,
       "categories": {
+        "资讯": 4,
+        "模型": 1,
+        "政策": 1
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "count": 10,
+      "sources": 2,
+      "categories": {
+        "资讯": 4,
+        "模型": 3,
         "芯片": 1,
-        "模型": 2,
         "研究": 1,
-        "资讯": 1,
         "政策": 1
       }
     },

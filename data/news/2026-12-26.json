@@ -1,8 +1,44 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-27T14:57:10+08:00",
-  "count": 6,
+  "generated_at": "2026-12-28T02:21:08+08:00",
+  "count": 10,
   "items": [
+    {
+      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+      "desc": "一场AI之外的创业潮，已悄然展开",
+      "link": "https://www.qbitai.com/2026/12/519737.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-26T21:50:45+08:00",
+      "time": "21:50"
+    },
+    {
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "desc": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+      "link": "https://www.qbitai.com/2026/12/519715.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-26T19:41:30+08:00",
+      "time": "19:41"
+    },
+    {
+      "title": "OpenAI要办学校了，年薪270万招六边形校长",
+      "desc": "OpenAI要办学校了。",
+      "link": "https://www.qbitai.com/2026/12/519708.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-26T14:43:31+08:00",
+      "time": "14:43"
+    },
+    {
+      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+      "desc": "AI的数据供给，也要拼工业化",
+      "link": "https://www.qbitai.com/2026/12/519693.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-26T14:40:41+08:00",
+      "time": "14:40"
+    },
     {
       "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
       "desc": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
