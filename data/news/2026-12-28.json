@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T15:54:33+08:00",
+  "count": 7,
+  "items": [
+    {
+      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "desc": "成本节省率最高达66.5%",
+      "link": "https://www.qbitai.com/2026/12/519915.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-28T15:02:16+08:00",
+      "time": "15:02"
+    },
+    {
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "desc": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+      "link": "https://www.qbitai.com/2026/12/519897.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-28T13:51:57+08:00",
+      "time": "13:51"
+    },
+    {
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "desc": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+      "link": "https://www.qbitai.com/2026/12/519893.html",
+      "source": "量子位",
+      "category": "产品",
+      "published": "2026-12-28T11:59:39+08:00",
+      "time": "11:59"
+    },
+    {
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "desc": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+      "link": "https://www.qbitai.com/2026/12/519889.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-28T10:58:09+08:00",
+      "time": "10:58"
+    },
+    {
+      "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+      "desc": "6天时间，从弱BSD干到强BSD",
+      "link": "https://www.qbitai.com/2026/12/519877.html",
+      "source": "量子位",
+      "category": "研究",
+      "published": "2026-12-28T08:37:34+08:00",
+      "time": "08:37"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "desc": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-28T03:32:22+08:00",
+      "time": "03:32"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "desc": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s…",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-28T01:00:00+08:00",
+      "time": "01:00"
+    }
+  ]
+}
