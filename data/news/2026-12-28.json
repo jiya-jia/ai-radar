@@ -1,8 +1,62 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T15:54:33+08:00",
-  "count": 7,
+  "generated_at": "2026-12-29T07:11:54+08:00",
+  "count": 13,
   "items": [
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "desc": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge AI",
+      "category": "芯片",
+      "published": "2026-12-28T23:13:10+08:00",
+      "time": "23:13"
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "desc": "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked…",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica",
+      "category": "研究",
+      "published": "2026-12-28T21:00:38+08:00",
+      "time": "21:00"
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "desc": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge AI",
+      "category": "机器人",
+      "published": "2026-12-28T21:00:00+08:00",
+      "time": "21:00"
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "desc": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines…",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-28T20:30:00+08:00",
+      "time": "20:30"
+    },
+    {
+      "title": "The AI race to where?",
+      "desc": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge AI",
+      "category": "资讯",
+      "published": "2026-12-28T20:00:00+08:00",
+      "time": "20:00"
+    },
+    {
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "desc": "巨头集体拉闸",
+      "link": "https://www.qbitai.com/2026/12/519945.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-28T15:32:44+08:00",
+      "time": "15:32"
+    },
     {
       "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
       "desc": "成本节省率最高达66.5%",

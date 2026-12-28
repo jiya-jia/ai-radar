@@ -1,17 +1,28 @@
 {
-  "generated_at": "2026-12-28T15:54:33+08:00",
-  "total_dates": 112,
-  "total_items": 2634,
+  "generated_at": "2026-12-29T07:11:54+08:00",
+  "total_dates": 113,
+  "total_items": 2643,
   "dates": [
     {
-      "date": "2026-12-28",
-      "count": 7,
-      "sources": 2,
+      "date": "2026-12-29",
+      "count": 3,
+      "sources": 1,
       "categories": {
-        "模型": 3,
         "资讯": 2,
-        "产品": 1,
-        "研究": 1
+        "模型": 1
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "count": 13,
+      "sources": 4,
+      "categories": {
+        "芯片": 1,
+        "研究": 2,
+        "机器人": 1,
+        "模型": 5,
+        "资讯": 3,
+        "产品": 1
       }
     },
     {
