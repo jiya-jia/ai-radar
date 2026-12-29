@@ -1,8 +1,89 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T15:58:52+08:00",
-  "count": 3,
+  "generated_at": "2026-12-30T04:37:55+08:00",
+  "count": 12,
   "items": [
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "desc": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI…",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2026-12-29T23:45:00+08:00",
+      "time": "23:45"
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "desc": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing…",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-29T21:57:14+08:00",
+      "time": "21:57"
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "desc": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-29T21:00:00+08:00",
+      "time": "21:00"
+    },
+    {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "desc": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation…",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge AI",
+      "category": "政策",
+      "published": "2026-12-29T21:00:00+08:00",
+      "time": "21:00"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "desc": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-29T19:11:29+08:00",
+      "time": "19:11"
+    },
+    {
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "desc": "国产算力快速适配",
+      "link": "https://www.qbitai.com/2026/12/520025.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-29T14:47:36+08:00",
+      "time": "14:47"
+    },
+    {
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "desc": "OpenAI又把编程门槛打下来了！",
+      "link": "https://www.qbitai.com/2026/12/520014.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-29T12:56:02+08:00",
+      "time": "12:56"
+    },
+    {
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "desc": "教机器人新本领，只需三步",
+      "link": "https://www.qbitai.com/2026/12/519999.html",
+      "source": "量子位",
+      "category": "机器人",
+      "published": "2026-12-29T11:17:30+08:00",
+      "time": "11:17"
+    },
+    {
+      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+      "desc": "“Agent一天，地上一年”",
+      "link": "https://www.qbitai.com/2026/12/519988.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-29T10:51:21+08:00",
+      "time": "10:51"
+    },
     {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "desc": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to…",
