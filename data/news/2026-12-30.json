@@ -1,8 +1,98 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T15:45:38+08:00",
-  "count": 5,
+  "generated_at": "2026-12-31T04:03:15+08:00",
+  "count": 15,
   "items": [
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "desc": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "category": "模型",
+      "published": "2026-12-30T23:27:00+08:00",
+      "time": "23:27"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "desc": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models…",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "category": "芯片",
+      "published": "2026-12-30T22:28:47+08:00",
+      "time": "22:28"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "desc": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "category": "融资",
+      "published": "2026-12-30T21:00:00+08:00",
+      "time": "21:00"
+    },
+    {
+      "title": "The year AI hacked it all",
+      "desc": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge AI",
+      "category": "模型",
+      "published": "2026-12-30T20:00:00+08:00",
+      "time": "20:00"
+    },
+    {
+      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "desc": "10余款新品齐发，开发者突破100万",
+      "link": "https://www.qbitai.com/2026/12/520127.html",
+      "source": "量子位",
+      "category": "芯片",
+      "published": "2026-12-30T19:51:56+08:00",
+      "time": "19:51"
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "desc": "After making its debut on the Pixel 10 last year , Google is now scrapping the Camera Coach feature that's designed to help you take better photos…",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge AI",
+      "category": "产品",
+      "published": "2026-12-30T19:00:48+08:00",
+      "time": "19:00"
+    },
+    {
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "desc": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+      "link": "https://www.qbitai.com/2026/12/520116.html",
+      "source": "量子位",
+      "category": "机器人",
+      "published": "2026-12-30T18:13:28+08:00",
+      "time": "18:13"
+    },
+    {
+      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+      "desc": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+      "link": "https://www.qbitai.com/2026/12/520099.html",
+      "source": "量子位",
+      "category": "机器人",
+      "published": "2026-12-30T15:52:09+08:00",
+      "time": "15:52"
+    },
+    {
+      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+      "desc": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+      "link": "https://www.qbitai.com/2026/12/520088.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-30T14:13:28+08:00",
+      "time": "14:13"
+    },
+    {
+      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+      "desc": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+      "link": "https://www.qbitai.com/2026/12/520085.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-30T14:06:28+08:00",
+      "time": "14:06"
+    },
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "desc": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
