@@ -1,8 +1,17 @@
 {
-  "generated_at": "2026-12-31T15:48:17+08:00",
-  "total_dates": 114,
-  "total_items": 2672,
+  "generated_at": "2027-01-01T04:24:51+08:00",
+  "total_dates": 115,
+  "total_items": 2675,
   "dates": [
+    {
+      "date": "2026-12-31",
+      "count": 3,
+      "sources": 2,
+      "categories": {
+        "资讯": 1,
+        "模型": 2
+      }
+    },
     {
       "date": "2026-12-30",
       "count": 15,
