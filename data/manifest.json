@@ -1,8 +1,19 @@
 {
-  "generated_at": "2027-01-01T15:59:01+08:00",
-  "total_dates": 115,
-  "total_items": 2678,
+  "generated_at": "2027-01-02T04:40:49+08:00",
+  "total_dates": 116,
+  "total_items": 2682,
   "dates": [
+    {
+      "date": "2027-01-01",
+      "count": 4,
+      "sources": 3,
+      "categories": {
+        "政策": 1,
+        "机器人": 1,
+        "资讯": 1,
+        "产品": 1
+      }
+    },
     {
       "date": "2026-12-31",
       "count": 6,

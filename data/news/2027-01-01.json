@@ -1,0 +1,43 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-02T04:40:49+08:00",
+  "count": 4,
+  "items": [
+    {
+      "title": "Meet the new tech laws of 2027",
+      "desc": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed…",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge AI",
+      "category": "政策",
+      "published": "2027-01-01T21:00:00+08:00",
+      "time": "21:00"
+    },
+    {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "desc": "From carrying out wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods, robots and drones became far more…",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source": "Ars Technica",
+      "category": "机器人",
+      "published": "2027-01-01T20:00:59+08:00",
+      "time": "20:00"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "desc": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "category": "资讯",
+      "published": "2027-01-01T03:27:58+08:00",
+      "time": "03:27"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "desc": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "category": "产品",
+      "published": "2027-01-01T02:30:00+08:00",
+      "time": "02:30"
+    }
+  ]
+}
