@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2027-01-01T04:24:51+08:00",
-  "count": 3,
+  "generated_at": "2027-01-01T15:59:01+08:00",
+  "count": 6,
   "items": [
     {
       "title": "2026’s biggest power play",
@@ -11,6 +11,33 @@
       "category": "资讯",
       "published": "2026-12-31T20:00:00+08:00",
       "time": "20:00"
+    },
+    {
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "desc": "模型能力用于新的行业作业任务",
+      "link": "https://www.qbitai.com/2026/12/520408.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2026-12-31T16:16:03+08:00",
+      "time": "16:16"
+    },
+    {
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "desc": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+      "link": "https://www.qbitai.com/2026/12/520317.html",
+      "source": "量子位",
+      "category": "融资",
+      "published": "2026-12-31T13:28:39+08:00",
+      "time": "13:28"
+    },
+    {
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "desc": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+      "link": "https://www.qbitai.com/2026/12/520306.html",
+      "source": "量子位",
+      "category": "研究",
+      "published": "2026-12-31T13:21:39+08:00",
+      "time": "13:21"
     },
     {
       "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
