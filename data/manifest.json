@@ -1,25 +1,26 @@
 {
-  "generated_at": "2027-01-02T04:40:49+08:00",
+  "generated_at": "2027-01-02T15:38:24+08:00",
   "total_dates": 116,
-  "total_items": 2682,
+  "total_items": 2689,
   "dates": [
     {
       "date": "2027-01-01",
-      "count": 4,
-      "sources": 3,
+      "count": 9,
+      "sources": 4,
       "categories": {
+        "模型": 3,
         "政策": 1,
         "机器人": 1,
-        "资讯": 1,
-        "产品": 1
+        "产品": 3,
+        "资讯": 1
       }
     },
     {
       "date": "2026-12-31",
-      "count": 6,
+      "count": 8,
       "sources": 2,
       "categories": {
-        "资讯": 1,
+        "资讯": 3,
         "模型": 3,
         "融资": 1,
         "研究": 1

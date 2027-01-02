@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2027-01-02T04:40:49+08:00",
-  "count": 6,
+  "generated_at": "2027-01-02T15:38:24+08:00",
+  "count": 8,
   "items": [
     {
       "title": "2026’s biggest power play",
@@ -20,6 +20,24 @@
       "category": "模型",
       "published": "2026-12-31T16:16:03+08:00",
       "time": "16:16"
+    },
+    {
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "desc": "「我们真是一群弱智。」",
+      "link": "https://www.qbitai.com/2026/12/520409.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-31T16:08:17+08:00",
+      "time": "16:08"
+    },
+    {
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "desc": "唐诗、宋词、元曲、明清小说、AI短剧。",
+      "link": "https://www.qbitai.com/2026/12/520392.html",
+      "source": "量子位",
+      "category": "资讯",
+      "published": "2026-12-31T15:51:19+08:00",
+      "time": "15:51"
     },
     {
       "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",

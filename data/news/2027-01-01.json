@@ -1,8 +1,17 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-02T04:40:49+08:00",
-  "count": 4,
+  "generated_at": "2027-01-02T15:38:24+08:00",
+  "count": 9,
   "items": [
+    {
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "desc": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "link": "https://www.qbitai.com/2027/01/520632.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2027-01-01T22:33:22+08:00",
+      "time": "22:33"
+    },
     {
       "title": "Meet the new tech laws of 2027",
       "desc": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed…",
@@ -20,6 +29,42 @@
       "category": "机器人",
       "published": "2027-01-01T20:00:59+08:00",
       "time": "20:00"
+    },
+    {
+      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "desc": "16张卡单月抠出10万利润",
+      "link": "https://www.qbitai.com/2027/01/520603.html",
+      "source": "量子位",
+      "category": "产品",
+      "published": "2027-01-01T16:22:55+08:00",
+      "time": "16:22"
+    },
+    {
+      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+      "desc": "刚道歉又翻车了……",
+      "link": "https://www.qbitai.com/2027/01/520542.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2027-01-01T15:36:24+08:00",
+      "time": "15:36"
+    },
+    {
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "desc": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+      "link": "https://www.qbitai.com/2027/01/520518.html",
+      "source": "量子位",
+      "category": "模型",
+      "published": "2027-01-01T15:35:00+08:00",
+      "time": "15:35"
+    },
+    {
+      "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+      "desc": "Siri这下怕是真要提前退休了。",
+      "link": "https://www.qbitai.com/2027/01/520456.html",
+      "source": "量子位",
+      "category": "产品",
+      "published": "2027-01-01T15:31:09+08:00",
+      "time": "15:31"
     },
     {
       "title": "AI is coming up with math that even experts find strange",
